@@ -1,0 +1,194 @@
+{
+  "config_name": "A_dense_only",
+  "total_questions": 18,
+  "metrics": {
+    "Recall@1": 0.731,
+    "Recall@3": 0.923,
+    "Recall@5": 0.923,
+    "Recall@10": 1.0,
+    "MRR": 0.857,
+    "NDCG@5": 0.857,
+    "NDCG@10": 0.878,
+    "Subq_Coverage": 0.833,
+    "Answer_Completeness": 0.852,
+    "Citation_Precision": 1.0,
+    "Abstention_Accuracy": 1.0,
+    "Hallucination_Rate": 0.0,
+    "Avg_Latency_s": 1.389
+  },
+  "by_domain": {
+    "Government & Public Policy": {
+      "count": 7,
+      "recall_5": 0.8,
+      "completeness": 0.81,
+      "citation_precision": 1.0,
+      "abstention_accuracy": 1.0
+    },
+    "Insurance Policies": {
+      "count": 6,
+      "recall_5": 1.0,
+      "completeness": 0.945,
+      "citation_precision": 1.0,
+      "abstention_accuracy": 1.0
+    },
+    "Software Engineering": {
+      "count": 5,
+      "recall_5": 1.0,
+      "completeness": 0.8,
+      "citation_precision": 1.0,
+      "abstention_accuracy": 1.0
+    }
+  },
+  "by_format": {
+    "DOCX": {
+      "count": 6,
+      "recall_5": 1.0,
+      "completeness": 0.945,
+      "citation_precision": 1.0,
+      "abstention_accuracy": 1.0
+    },
+    "HTML": {
+      "count": 12,
+      "recall_5": 0.889,
+      "completeness": 0.806,
+      "citation_precision": 1.0,
+      "abstention_accuracy": 1.0
+    }
+  },
+  "by_category": {
+    "Adversarial": {
+      "count": 2,
+      "recall_5": null,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": 1.0
+    },
+    "Conditional": {
+      "count": 2,
+      "recall_5": 1.0,
+      "completeness": 0.834,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Direct factual": {
+      "count": 3,
+      "recall_5": 0.667,
+      "completeness": 0.556,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Missing-information abstention": {
+      "count": 3,
+      "recall_5": null,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": 1.0
+    },
+    "Multi-hop": {
+      "count": 1,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Multi-part": {
+      "count": 1,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Numerical": {
+      "count": 3,
+      "recall_5": 1.0,
+      "completeness": 0.889,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Semantic paraphrasing": {
+      "count": 3,
+      "recall_5": 1.0,
+      "completeness": 0.778,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    }
+  },
+  "by_difficulty": {
+    "easy": {
+      "count": 8,
+      "recall_5": 0.875,
+      "completeness": 0.709,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "hard": {
+      "count": 4,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": 1.0
+    },
+    "medium": {
+      "count": 6,
+      "recall_5": 1.0,
+      "completeness": 0.945,
+      "citation_precision": 1.0,
+      "abstention_accuracy": 1.0
+    }
+  },
+  "by_doc_length": {
+    "long": {
+      "count": 5,
+      "recall_5": 1.0,
+      "completeness": 0.8,
+      "citation_precision": 1.0,
+      "abstention_accuracy": 1.0
+    },
+    "medium": {
+      "count": 13,
+      "recall_5": 0.889,
+      "completeness": 0.872,
+      "citation_precision": 1.0,
+      "abstention_accuracy": 1.0
+    }
+  },
+  "failures_count": 1,
+  "failures": [
+    {
+      "question_id": "gov_nist_cybersecurity_q1",
+      "category": "Direct factual",
+      "domain": "Government & Public Policy",
+      "format": "HTML",
+      "question": "What is the primary purpose of the NIST Cybersecurity Framework (CSF)?",
+      "expected_answer": "Helping organizations to better understand and improve their management of cybersecurity risk",
+      "actual_answer": "The primary purpose of the NIST Cybersecurity Framework (CSF) is for industry, government, and organizations to reduce cybersecurity risks [nist_csf_overview.html, Section: CSF 2.0].",
+      "expected_phrases": [
+        "better understand and improve their management"
+      ],
+      "failure_category": "Retrieval/Ranking failure (missing phrases: ['better understand and improve their management'])",
+      "top_retrieved": [
+        {
+          "file": "nist_csf_overview.html",
+          "sec": "CSF 2.0",
+          "dense": 0.721,
+          "bm25": 0.0,
+          "rerank": 0.0
+        },
+        {
+          "file": "nist_csf_overview.html",
+          "sec": "Latest Updates",
+          "dense": 0.718,
+          "bm25": 0.0,
+          "rerank": 0.0
+        },
+        {
+          "file": "nist_csf_overview.html",
+          "sec": "Latest Updates",
+          "dense": 0.718,
+          "bm25": 0.0,
+          "rerank": 0.0
+        }
+      ]
+    }
+  ]
+}

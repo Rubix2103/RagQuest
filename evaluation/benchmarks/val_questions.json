@@ -1,0 +1,319 @@
+[
+  {
+    "question_id": "tech_pep8_style_q1",
+    "doc_id": "tech_pep8_style",
+    "filename": "python_pep8_style_guide.html",
+    "domain": "Software Engineering",
+    "format": "HTML",
+    "doc_length": "long",
+    "source_type": "real_world",
+    "question": "What is the recommended number of spaces per indentation level?",
+    "category": "Direct factual",
+    "expected_answer": "4 spaces per indentation level",
+    "evidence_phrases": [
+      "Use 4 spaces per indentation level."
+    ],
+    "expected_location": "Indentation",
+    "should_abstain": false,
+    "difficulty": "easy"
+  },
+  {
+    "question_id": "tech_pep8_style_q2",
+    "doc_id": "tech_pep8_style",
+    "filename": "python_pep8_style_guide.html",
+    "domain": "Software Engineering",
+    "format": "HTML",
+    "doc_length": "long",
+    "source_type": "real_world",
+    "question": "How many spaces should be used for each level of code indentation according to PEP 8?",
+    "category": "Semantic paraphrasing",
+    "expected_answer": "Four spaces",
+    "evidence_phrases": [
+      "Use 4 spaces per indentation level."
+    ],
+    "expected_location": "Indentation",
+    "should_abstain": false,
+    "difficulty": "easy"
+  },
+  {
+    "question_id": "tech_pep8_style_q3",
+    "doc_id": "tech_pep8_style",
+    "filename": "python_pep8_style_guide.html",
+    "domain": "Software Engineering",
+    "format": "HTML",
+    "doc_length": "long",
+    "source_type": "real_world",
+    "question": "In what year was PEP 526 accepted according to the variable annotations section?",
+    "category": "Numerical",
+    "expected_answer": "Python 3.6",
+    "evidence_phrases": [
+      "Although the PEP 526 is accepted for Python 3.6"
+    ],
+    "expected_location": "Variable Annotations",
+    "should_abstain": false,
+    "difficulty": "medium"
+  },
+  {
+    "question_id": "tech_pep8_style_q5",
+    "doc_id": "tech_pep8_style",
+    "filename": "python_pep8_style_guide.html",
+    "domain": "Software Engineering",
+    "format": "HTML",
+    "doc_length": "long",
+    "source_type": "real_world",
+    "question": "How should variable annotations handle spaces around the colon and equality sign?",
+    "category": "Conditional",
+    "expected_answer": "There should be a single space after the colon, no space before the colon, and exactly one space on both sides of the equality sign if there is a right-hand side.",
+    "evidence_phrases": [
+      "have a single space after the colon",
+      "no space before the colon"
+    ],
+    "expected_location": "Variable Annotations",
+    "should_abstain": false,
+    "difficulty": "medium"
+  },
+  {
+    "question_id": "tech_pep8_style_q6",
+    "doc_id": "tech_pep8_style",
+    "filename": "python_pep8_style_guide.html",
+    "domain": "Software Engineering",
+    "format": "HTML",
+    "doc_length": "long",
+    "source_type": "real_world",
+    "question": "What are the official guidelines for styling docstrings, and what formatting tags do they require?",
+    "category": "Missing-information abstention",
+    "expected_answer": "ABSTAIN - not in document",
+    "evidence_phrases": [],
+    "expected_location": "Documentation Strings",
+    "should_abstain": true,
+    "difficulty": "hard"
+  },
+  {
+    "question_id": "gov_nist_cybersecurity_q1",
+    "doc_id": "gov_nist_cybersecurity",
+    "filename": "nist_csf_overview.html",
+    "domain": "Government & Public Policy",
+    "format": "HTML",
+    "doc_length": "medium",
+    "source_type": "real_world",
+    "question": "What is the primary purpose of the NIST Cybersecurity Framework (CSF)?",
+    "category": "Direct factual",
+    "expected_answer": "Helping organizations to better understand and improve their management of cybersecurity risk",
+    "evidence_phrases": [
+      "better understand and improve their management"
+    ],
+    "expected_location": "Page 1 | Cybersecurity Framework",
+    "should_abstain": false,
+    "difficulty": "easy"
+  },
+  {
+    "question_id": "gov_nist_cybersecurity_q2",
+    "doc_id": "gov_nist_cybersecurity",
+    "filename": "nist_csf_overview.html",
+    "domain": "Government & Public Policy",
+    "format": "HTML",
+    "doc_length": "medium",
+    "source_type": "real_world",
+    "question": "In what way does the document describe the utility of the CSF 2.0 for various entities?",
+    "category": "Semantic paraphrasing",
+    "expected_answer": "It is used by industry, government, and other organizations to lower their cybersecurity risks.",
+    "evidence_phrases": [
+      "industry, government, and organizations to reduce"
+    ],
+    "expected_location": "Page 1 | CSF 2.0",
+    "should_abstain": false,
+    "difficulty": "medium"
+  },
+  {
+    "question_id": "gov_nist_cybersecurity_q3",
+    "doc_id": "gov_nist_cybersecurity",
+    "filename": "nist_csf_overview.html",
+    "domain": "Government & Public Policy",
+    "format": "HTML",
+    "doc_length": "medium",
+    "source_type": "real_world",
+    "question": "On what date is the NCCoE hosting the webinar regarding the Semiconductor Manufacturing Profile?",
+    "category": "Numerical",
+    "expected_answer": "December 10, 2026",
+    "evidence_phrases": [
+      "webinar on December 10, 2026"
+    ],
+    "expected_location": "Page 1 | Latest Updates",
+    "should_abstain": false,
+    "difficulty": "easy"
+  },
+  {
+    "question_id": "gov_nist_cybersecurity_q4",
+    "doc_id": "gov_nist_cybersecurity",
+    "filename": "nist_csf_overview.html",
+    "domain": "Government & Public Policy",
+    "format": "HTML",
+    "doc_length": "medium",
+    "source_type": "real_world",
+    "question": "Which specific NIST laboratory is listed under the 'Laboratories' section, and what is one of the 'Major Programs' listed in the document?",
+    "category": "Multi-part",
+    "expected_answer": "The Engineering Laboratory is a listed laboratory, and the CHIPS for America Initiative is a listed major program.",
+    "evidence_phrases": [
+      "Engineering Laboratory",
+      "CHIPS for America Initiative"
+    ],
+    "expected_location": "Page 1 | General",
+    "should_abstain": false,
+    "difficulty": "medium"
+  },
+  {
+    "question_id": "gov_nist_cybersecurity_q5",
+    "doc_id": "gov_nist_cybersecurity",
+    "filename": "nist_csf_overview.html",
+    "domain": "Government & Public Policy",
+    "format": "HTML",
+    "doc_length": "medium",
+    "source_type": "real_world",
+    "question": "If a website is an official government organization in the United States, what domain suffix must it use?",
+    "category": "Conditional",
+    "expected_answer": ".gov",
+    "evidence_phrases": [
+      "Official websites use .gov"
+    ],
+    "expected_location": "Page 1 | General",
+    "should_abstain": false,
+    "difficulty": "easy"
+  },
+  {
+    "question_id": "gov_nist_cybersecurity_q6",
+    "doc_id": "gov_nist_cybersecurity",
+    "filename": "nist_csf_overview.html",
+    "domain": "Government & Public Policy",
+    "format": "HTML",
+    "doc_length": "medium",
+    "source_type": "real_world",
+    "question": "What is the annual budget allocated to the NIST Cybersecurity Framework program?",
+    "category": "Missing-information abstention",
+    "expected_answer": "ABSTAIN - not in document",
+    "evidence_phrases": [],
+    "expected_location": "N/A",
+    "should_abstain": true,
+    "difficulty": "medium"
+  },
+  {
+    "question_id": "gov_nist_cybersecurity_q7",
+    "doc_id": "gov_nist_cybersecurity",
+    "filename": "nist_csf_overview.html",
+    "domain": "Government & Public Policy",
+    "format": "HTML",
+    "doc_length": "medium",
+    "source_type": "real_world",
+    "question": "According to the document, which version of the Cybersecurity Framework was released in 2028?",
+    "category": "Adversarial",
+    "expected_answer": "ABSTAIN - not in document",
+    "evidence_phrases": [],
+    "expected_location": "N/A",
+    "should_abstain": true,
+    "difficulty": "hard"
+  },
+  {
+    "question_id": "ins_health_docx_q1",
+    "doc_id": "ins_health_docx",
+    "filename": "aurora_health_shield_policy.docx",
+    "domain": "Insurance Policies",
+    "format": "DOCX",
+    "doc_length": "medium",
+    "source_type": "synthetic_controlled",
+    "question": "What is the minimum duration of stay required for in-patient hospitalization to be covered under the policy?",
+    "category": "Direct factual",
+    "expected_answer": "24 consecutive hours",
+    "evidence_phrases": [
+      "minimum stay of 24 consecutive hours"
+    ],
+    "expected_location": "1. Coverage Limits & Deductibles",
+    "should_abstain": false,
+    "difficulty": "easy"
+  },
+  {
+    "question_id": "ins_health_docx_q2",
+    "doc_id": "ins_health_docx",
+    "filename": "aurora_health_shield_policy.docx",
+    "domain": "Insurance Policies",
+    "format": "DOCX",
+    "doc_length": "medium",
+    "source_type": "synthetic_controlled",
+    "question": "How long does a policyholder have to file their reimbursement paperwork after leaving the hospital?",
+    "category": "Semantic paraphrasing",
+    "expected_answer": "15 days",
+    "evidence_phrases": [
+      "submitted within 15 days"
+    ],
+    "expected_location": "3. Claims & Reimbursement Deadlines",
+    "should_abstain": false,
+    "difficulty": "easy"
+  },
+  {
+    "question_id": "ins_health_docx_q3",
+    "doc_id": "ins_health_docx",
+    "filename": "aurora_health_shield_policy.docx",
+    "domain": "Insurance Policies",
+    "format": "DOCX",
+    "doc_length": "medium",
+    "source_type": "synthetic_controlled",
+    "question": "What is the annual deductible for a policyholder enrolled in the Gold plan?",
+    "category": "Numerical",
+    "expected_answer": "$500",
+    "evidence_phrases": [
+      "Gold | $500"
+    ],
+    "expected_location": "3. Claims & Reimbursement Deadlines (Table)",
+    "should_abstain": false,
+    "difficulty": "easy"
+  },
+  {
+    "question_id": "ins_health_docx_q5",
+    "doc_id": "ins_health_docx",
+    "filename": "aurora_health_shield_policy.docx",
+    "domain": "Insurance Policies",
+    "format": "DOCX",
+    "doc_length": "medium",
+    "source_type": "synthetic_controlled",
+    "question": "If a policyholder undergoes a planned surgery, how many days of pre-hospitalization expenses are covered, and how many hours before admission must they notify the insurer?",
+    "category": "Multi-hop",
+    "expected_answer": "30 days of pre-hospitalization expenses are covered, and notification must occur at least 48 hours prior to admission.",
+    "evidence_phrases": [
+      "covered up to 30 days",
+      "intimated at least 48 hours"
+    ],
+    "expected_location": "1. Coverage Limits & Deductibles; 3. Claims & Reimbursement Deadlines",
+    "should_abstain": false,
+    "difficulty": "hard"
+  },
+  {
+    "question_id": "ins_health_docx_q6",
+    "doc_id": "ins_health_docx",
+    "filename": "aurora_health_shield_policy.docx",
+    "domain": "Insurance Policies",
+    "format": "DOCX",
+    "doc_length": "medium",
+    "source_type": "synthetic_controlled",
+    "question": "What is the specific coverage limit for maternity-related complications under the Aurora Health Shield policy?",
+    "category": "Missing-information abstention",
+    "expected_answer": "ABSTAIN - not in document",
+    "evidence_phrases": [],
+    "expected_location": "N/A",
+    "should_abstain": true,
+    "difficulty": "medium"
+  },
+  {
+    "question_id": "ins_health_docx_q7",
+    "doc_id": "ins_health_docx",
+    "filename": "aurora_health_shield_policy.docx",
+    "domain": "Insurance Policies",
+    "format": "DOCX",
+    "doc_length": "medium",
+    "source_type": "synthetic_controlled",
+    "question": "Under the policy terms, what is the 5% co-pay requirement for Platinum plan members over the age of 60?",
+    "category": "Adversarial",
+    "expected_answer": "ABSTAIN - not in document",
+    "evidence_phrases": [],
+    "expected_location": "3. Claims & Reimbursement Deadlines (Table)",
+    "should_abstain": true,
+    "difficulty": "hard"
+  }
+]

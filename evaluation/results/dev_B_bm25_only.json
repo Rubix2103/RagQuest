@@ -1,0 +1,467 @@
+{
+  "config_name": "B_bm25_only",
+  "total_questions": 75,
+  "metrics": {
+    "Recall@1": 0.689,
+    "Recall@3": 0.856,
+    "Recall@5": 0.885,
+    "Recall@10": 0.904,
+    "MRR": 0.793,
+    "NDCG@5": 0.814,
+    "NDCG@10": 0.821,
+    "Subq_Coverage": 0.8,
+    "Answer_Completeness": 0.92,
+    "Citation_Precision": 1.0,
+    "Abstention_Accuracy": 0.0,
+    "Hallucination_Rate": 0.0,
+    "Avg_Latency_s": 0.001
+  },
+  "by_domain": {
+    "Academic Regulations": {
+      "count": 5,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Business Operations": {
+      "count": 6,
+      "recall_5": 0.5,
+      "completeness": 0.667,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Financial Reports": {
+      "count": 13,
+      "recall_5": 0.778,
+      "completeness": 0.846,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Government & Public Policy": {
+      "count": 13,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Healthcare": {
+      "count": 11,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Legal Agreements": {
+      "count": 6,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Product Manuals": {
+      "count": 6,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Scientific Research": {
+      "count": 6,
+      "recall_5": 0.75,
+      "completeness": 0.833,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Technical Documentation": {
+      "count": 9,
+      "recall_5": 0.833,
+      "completeness": 0.889,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    }
+  },
+  "by_format": {
+    "CSV": {
+      "count": 12,
+      "recall_5": 0.625,
+      "completeness": 0.75,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "DB": {
+      "count": 6,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "HTML": {
+      "count": 11,
+      "recall_5": 0.857,
+      "completeness": 0.909,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "JSON": {
+      "count": 6,
+      "recall_5": 0.75,
+      "completeness": 0.833,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "JSONL": {
+      "count": 6,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "PDF": {
+      "count": 18,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "TXT": {
+      "count": 9,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "XLSX": {
+      "count": 7,
+      "recall_5": 0.8,
+      "completeness": 0.857,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    }
+  },
+  "by_category": {
+    "Adversarial": {
+      "count": 11,
+      "recall_5": null,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Comparison": {
+      "count": 2,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Conditional": {
+      "count": 1,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Direct factual": {
+      "count": 12,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Missing-information abstention": {
+      "count": 13,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Multi-hop": {
+      "count": 5,
+      "recall_5": 0.8,
+      "completeness": 0.8,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Multi-part": {
+      "count": 7,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Numerical": {
+      "count": 12,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Semantic paraphrasing": {
+      "count": 11,
+      "recall_5": 0.545,
+      "completeness": 0.545,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Table": {
+      "count": 1,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    }
+  },
+  "by_difficulty": {
+    "easy": {
+      "count": 29,
+      "recall_5": 0.955,
+      "completeness": 0.966,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "hard": {
+      "count": 20,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "medium": {
+      "count": 26,
+      "recall_5": 0.773,
+      "completeness": 0.808,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    }
+  },
+  "by_doc_length": {
+    "long": {
+      "count": 12,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "medium": {
+      "count": 21,
+      "recall_5": 0.933,
+      "completeness": 0.952,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "short": {
+      "count": 42,
+      "recall_5": 0.828,
+      "completeness": 0.881,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    }
+  },
+  "failures_count": 6,
+  "failures": [
+    {
+      "question_id": "sci_attention_paper_q2",
+      "category": "Semantic paraphrasing",
+      "domain": "Scientific Research",
+      "format": "HTML",
+      "question": "What is the title of the research paper authored by Ashish Vaswani and others in this document?",
+      "expected_phrases": [
+        "Title:Attention Is All You Need"
+      ],
+      "failure_category": "Retrieval/Ranking failure (expected phrases missing in top-5)",
+      "top_retrieved": [
+        {
+          "file": "arxiv_1706_03762_attention.html",
+          "sec": "Access Paper:",
+          "dense": 0.0,
+          "bm25": 1.0,
+          "rerank": 0.0
+        },
+        {
+          "file": "arxiv_1706_03762_attention.html",
+          "sec": "Access Paper:",
+          "dense": 0.0,
+          "bm25": 0.363,
+          "rerank": 0.0
+        },
+        {
+          "file": "us_constitution_bill_of_rights.txt",
+          "sec": "General Content",
+          "dense": 0.0,
+          "bm25": 0.31,
+          "rerank": 0.0
+        }
+      ]
+    },
+    {
+      "question_id": "fin_veridian_xlsx_q2",
+      "category": "Semantic paraphrasing",
+      "domain": "Financial Reports",
+      "format": "XLSX",
+      "question": "How much money did the company make in total from sales during the 2025 fiscal year?",
+      "expected_phrases": [
+        "Total Revenue | 412.5 | 489 | 562.4"
+      ],
+      "failure_category": "Retrieval/Ranking failure (expected phrases missing in top-5)",
+      "top_retrieved": [
+        {
+          "file": "who_hand_hygiene_fact_sheet.html",
+          "sec": "A global concern",
+          "dense": 0.0,
+          "bm25": 1.0,
+          "rerank": 0.0
+        },
+        {
+          "file": "who_hand_hygiene_fact_sheet.html",
+          "sec": "WHO response",
+          "dense": 0.0,
+          "bm25": 0.767,
+          "rerank": 0.0
+        },
+        {
+          "file": "rfc8259_json_spec.txt",
+          "sec": "General Content",
+          "dense": 0.0,
+          "bm25": 0.526,
+          "rerank": 0.0
+        }
+      ]
+    },
+    {
+      "question_id": "biz_warehouse_csv_q2",
+      "category": "Semantic paraphrasing",
+      "domain": "Business Operations",
+      "format": "CSV",
+      "question": "Which facility has the highest average time spent on packing items?",
+      "expected_phrases": [
+        "WH-EAST | Kolkata | 94.5 | 22.0"
+      ],
+      "failure_category": "Retrieval/Ranking failure (expected phrases missing in top-5)",
+      "top_retrieved": [
+        {
+          "file": "who_hand_hygiene_fact_sheet.html",
+          "sec": "Drug resistance in bacteria",
+          "dense": 0.0,
+          "bm25": 1.0,
+          "rerank": 0.0
+        },
+        {
+          "file": "us_constitution_bill_of_rights.txt",
+          "sec": "General Content",
+          "dense": 0.0,
+          "bm25": 0.779,
+          "rerank": 0.0
+        },
+        {
+          "file": "us_constitution_bill_of_rights.txt",
+          "sec": "General Content",
+          "dense": 0.0,
+          "bm25": 0.779,
+          "rerank": 0.0
+        }
+      ]
+    },
+    {
+      "question_id": "biz_warehouse_csv_q4",
+      "category": "Multi-hop",
+      "domain": "Business Operations",
+      "format": "CSV",
+      "question": "Who manages the warehouse that achieves an on-time dispatch rate of 98.4%, and what is its average packing time?",
+      "expected_phrases": [
+        "WH-NORTH | Delhi | 98.4 | 14.2 | 0.4 | Rohan Verma"
+      ],
+      "failure_category": "Retrieval/Ranking failure (expected phrases missing in top-5)",
+      "top_retrieved": [
+        {
+          "file": "rfc8259_json_spec.txt",
+          "sec": "General Content",
+          "dense": 0.0,
+          "bm25": 1.0,
+          "rerank": 0.0
+        },
+        {
+          "file": "who_hand_hygiene_fact_sheet.html",
+          "sec": "Drug resistance in bacteria",
+          "dense": 0.0,
+          "bm25": 0.973,
+          "rerank": 0.0
+        },
+        {
+          "file": "us_constitution_bill_of_rights.txt",
+          "sec": "General Content",
+          "dense": 0.0,
+          "bm25": 0.869,
+          "rerank": 0.0
+        }
+      ]
+    },
+    {
+      "question_id": "tech_ratelimit_json_q2",
+      "category": "Semantic paraphrasing",
+      "domain": "Technical Documentation",
+      "format": "JSON",
+      "question": "How many calls can a Free subscriber make in a 24-hour period before hitting their cap?",
+      "expected_phrases": [
+        "daily_quota: 1000"
+      ],
+      "failure_category": "Retrieval/Ranking failure (expected phrases missing in top-5)",
+      "top_retrieved": [
+        {
+          "file": "us_constitution_bill_of_rights.txt",
+          "sec": "General Content",
+          "dense": 0.0,
+          "bm25": 1.0,
+          "rerank": 0.0
+        },
+        {
+          "file": "us_constitution_bill_of_rights.txt",
+          "sec": "General Content",
+          "dense": 0.0,
+          "bm25": 1.0,
+          "rerank": 0.0
+        },
+        {
+          "file": "apex_cloud_msa_2026.pdf",
+          "sec": "Introduction",
+          "dense": 0.0,
+          "bm25": 0.967,
+          "rerank": 0.0
+        }
+      ]
+    },
+    {
+      "question_id": "fin_sales_csv_q2",
+      "category": "Semantic paraphrasing",
+      "domain": "Financial Reports",
+      "format": "CSV",
+      "question": "Which geographic territory generated a revenue of exactly $2,156,000 during the third quarter of 2026?",
+      "expected_phrases": [
+        "Europe | 9800 | 2156000"
+      ],
+      "failure_category": "Retrieval/Ranking failure (expected phrases missing in top-5)",
+      "top_retrieved": [
+        {
+          "file": "rfc8259_json_spec.txt",
+          "sec": "General Content",
+          "dense": 0.0,
+          "bm25": 1.0,
+          "rerank": 0.0
+        },
+        {
+          "file": "regional_sales_q3_2026.csv",
+          "sec": "CSV Dataset Summary",
+          "dense": 0.0,
+          "bm25": 0.671,
+          "rerank": 0.0
+        },
+        {
+          "file": "veridian_fy2025_financials.xlsx",
+          "sec": "Sheet: Guidance_Notes (Rows 1-3)",
+          "dense": 0.0,
+          "bm25": 0.67,
+          "rerank": 0.0
+        }
+      ]
+    }
+  ]
+}

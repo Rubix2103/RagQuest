@@ -1,0 +1,365 @@
+{
+  "config_name": "C_hybrid_no_rerank",
+  "total_questions": 75,
+  "metrics": {
+    "Recall@1": 0.763,
+    "Recall@3": 0.942,
+    "Recall@5": 0.942,
+    "Recall@10": 0.981,
+    "MRR": 0.858,
+    "NDCG@5": 0.875,
+    "NDCG@10": 0.888,
+    "Subq_Coverage": 0.78,
+    "Answer_Completeness": 0.96,
+    "Citation_Precision": 1.0,
+    "Abstention_Accuracy": 0.0,
+    "Hallucination_Rate": 0.0,
+    "Avg_Latency_s": 3.51
+  },
+  "by_domain": {
+    "Academic Regulations": {
+      "count": 5,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Business Operations": {
+      "count": 6,
+      "recall_5": 0.75,
+      "completeness": 0.833,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Financial Reports": {
+      "count": 13,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Government & Public Policy": {
+      "count": 13,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Healthcare": {
+      "count": 11,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Legal Agreements": {
+      "count": 6,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Product Manuals": {
+      "count": 6,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Scientific Research": {
+      "count": 6,
+      "recall_5": 0.5,
+      "completeness": 0.667,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Technical Documentation": {
+      "count": 9,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    }
+  },
+  "by_format": {
+    "CSV": {
+      "count": 12,
+      "recall_5": 0.875,
+      "completeness": 0.917,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "DB": {
+      "count": 6,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "HTML": {
+      "count": 11,
+      "recall_5": 0.714,
+      "completeness": 0.818,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "JSON": {
+      "count": 6,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "JSONL": {
+      "count": 6,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "PDF": {
+      "count": 18,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "TXT": {
+      "count": 9,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "XLSX": {
+      "count": 7,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    }
+  },
+  "by_category": {
+    "Adversarial": {
+      "count": 11,
+      "recall_5": null,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Comparison": {
+      "count": 2,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Conditional": {
+      "count": 1,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Direct factual": {
+      "count": 12,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Missing-information abstention": {
+      "count": 13,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Multi-hop": {
+      "count": 5,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Multi-part": {
+      "count": 7,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Numerical": {
+      "count": 12,
+      "recall_5": 0.917,
+      "completeness": 0.917,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Semantic paraphrasing": {
+      "count": 11,
+      "recall_5": 0.818,
+      "completeness": 0.818,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Table": {
+      "count": 1,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    }
+  },
+  "by_difficulty": {
+    "easy": {
+      "count": 29,
+      "recall_5": 0.909,
+      "completeness": 0.931,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "hard": {
+      "count": 20,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "medium": {
+      "count": 26,
+      "recall_5": 0.955,
+      "completeness": 0.962,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    }
+  },
+  "by_doc_length": {
+    "long": {
+      "count": 12,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "medium": {
+      "count": 21,
+      "recall_5": 0.867,
+      "completeness": 0.905,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "short": {
+      "count": 42,
+      "recall_5": 0.966,
+      "completeness": 0.976,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    }
+  },
+  "failures_count": 3,
+  "failures": [
+    {
+      "question_id": "sci_attention_paper_q1",
+      "category": "Numerical",
+      "domain": "Scientific Research",
+      "format": "HTML",
+      "question": "How many pages long is the paper titled Attention Is All You Need?",
+      "expected_phrases": [
+        "15 pages, 5 figures"
+      ],
+      "failure_category": "Retrieval/Ranking failure (expected phrases missing in top-5)",
+      "top_retrieved": [
+        {
+          "file": "arxiv_1706_03762_attention.html",
+          "sec": "Access Paper:",
+          "dense": 0.58,
+          "bm25": 1.0,
+          "rerank": 0.0
+        },
+        {
+          "file": "arxiv_1706_03762_attention.html",
+          "sec": "Title:Attention Is All You Need",
+          "dense": 0.573,
+          "bm25": 0.559,
+          "rerank": 0.0
+        },
+        {
+          "file": "arxiv_1706_03762_attention.html",
+          "sec": "arXivLabs: experimental projects with community collaborators",
+          "dense": 0.358,
+          "bm25": 0.255,
+          "rerank": 0.0
+        }
+      ]
+    },
+    {
+      "question_id": "sci_attention_paper_q2",
+      "category": "Semantic paraphrasing",
+      "domain": "Scientific Research",
+      "format": "HTML",
+      "question": "What is the title of the research paper authored by Ashish Vaswani and others in this document?",
+      "expected_phrases": [
+        "Title:Attention Is All You Need"
+      ],
+      "failure_category": "Retrieval/Ranking failure (expected phrases missing in top-5)",
+      "top_retrieved": [
+        {
+          "file": "arxiv_1706_03762_attention.html",
+          "sec": "Access Paper:",
+          "dense": 0.355,
+          "bm25": 1.0,
+          "rerank": 0.0
+        },
+        {
+          "file": "arxiv_1706_03762_attention.html",
+          "sec": "Access Paper:",
+          "dense": 0.345,
+          "bm25": 1.0,
+          "rerank": 0.0
+        },
+        {
+          "file": "rfc8259_json_spec.txt",
+          "sec": "General Content",
+          "dense": 0.321,
+          "bm25": 0.993,
+          "rerank": 0.0
+        }
+      ]
+    },
+    {
+      "question_id": "biz_warehouse_csv_q2",
+      "category": "Semantic paraphrasing",
+      "domain": "Business Operations",
+      "format": "CSV",
+      "question": "Which facility has the highest average time spent on packing items?",
+      "expected_phrases": [
+        "WH-EAST | Kolkata | 94.5 | 22.0"
+      ],
+      "failure_category": "Retrieval/Ranking failure (expected phrases missing in top-5)",
+      "top_retrieved": [
+        {
+          "file": "who_hand_hygiene_fact_sheet.html",
+          "sec": "Drug resistance in bacteria",
+          "dense": 0.175,
+          "bm25": 0.838,
+          "rerank": 0.0
+        },
+        {
+          "file": "scanned_safety_bulletin.pdf",
+          "sec": "Page 1 (OCR)",
+          "dense": 0.254,
+          "bm25": 0.361,
+          "rerank": 0.0
+        },
+        {
+          "file": "who_hand_hygiene_fact_sheet.html",
+          "sec": "General",
+          "dense": 0.209,
+          "bm25": 0.382,
+          "rerank": 0.0
+        }
+      ]
+    }
+  ]
+}

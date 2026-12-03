@@ -1,0 +1,365 @@
+{
+  "config_name": "A_dense_only",
+  "total_questions": 75,
+  "metrics": {
+    "Recall@1": 0.83,
+    "Recall@3": 0.942,
+    "Recall@5": 0.942,
+    "Recall@10": 0.942,
+    "MRR": 0.888,
+    "NDCG@5": 0.898,
+    "NDCG@10": 0.897,
+    "Subq_Coverage": 0.653,
+    "Answer_Completeness": 0.96,
+    "Citation_Precision": 1.0,
+    "Abstention_Accuracy": 0.0,
+    "Hallucination_Rate": 0.0,
+    "Avg_Latency_s": 0.038
+  },
+  "by_domain": {
+    "Academic Regulations": {
+      "count": 5,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Business Operations": {
+      "count": 6,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Financial Reports": {
+      "count": 13,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Government & Public Policy": {
+      "count": 13,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Healthcare": {
+      "count": 11,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Legal Agreements": {
+      "count": 6,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Product Manuals": {
+      "count": 6,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Scientific Research": {
+      "count": 6,
+      "recall_5": 0.25,
+      "completeness": 0.5,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Technical Documentation": {
+      "count": 9,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    }
+  },
+  "by_format": {
+    "CSV": {
+      "count": 12,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "DB": {
+      "count": 6,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "HTML": {
+      "count": 11,
+      "recall_5": 0.571,
+      "completeness": 0.727,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "JSON": {
+      "count": 6,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "JSONL": {
+      "count": 6,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "PDF": {
+      "count": 18,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "TXT": {
+      "count": 9,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "XLSX": {
+      "count": 7,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    }
+  },
+  "by_category": {
+    "Adversarial": {
+      "count": 11,
+      "recall_5": null,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Comparison": {
+      "count": 2,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Conditional": {
+      "count": 1,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Direct factual": {
+      "count": 12,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Missing-information abstention": {
+      "count": 13,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Multi-hop": {
+      "count": 5,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Multi-part": {
+      "count": 7,
+      "recall_5": 0.857,
+      "completeness": 0.857,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Numerical": {
+      "count": 12,
+      "recall_5": 0.917,
+      "completeness": 0.917,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Semantic paraphrasing": {
+      "count": 11,
+      "recall_5": 0.909,
+      "completeness": 0.909,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Table": {
+      "count": 1,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    }
+  },
+  "by_difficulty": {
+    "easy": {
+      "count": 29,
+      "recall_5": 0.909,
+      "completeness": 0.931,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "hard": {
+      "count": 20,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "medium": {
+      "count": 26,
+      "recall_5": 0.955,
+      "completeness": 0.962,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    }
+  },
+  "by_doc_length": {
+    "long": {
+      "count": 12,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "medium": {
+      "count": 21,
+      "recall_5": 0.8,
+      "completeness": 0.857,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "short": {
+      "count": 42,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    }
+  },
+  "failures_count": 3,
+  "failures": [
+    {
+      "question_id": "sci_attention_paper_q1",
+      "category": "Numerical",
+      "domain": "Scientific Research",
+      "format": "HTML",
+      "question": "How many pages long is the paper titled Attention Is All You Need?",
+      "expected_phrases": [
+        "15 pages, 5 figures"
+      ],
+      "failure_category": "Retrieval/Ranking failure (expected phrases missing in top-5)",
+      "top_retrieved": [
+        {
+          "file": "arxiv_1706_03762_attention.html",
+          "sec": "Access Paper:",
+          "dense": 0.58,
+          "bm25": 0.0,
+          "rerank": 0.0
+        },
+        {
+          "file": "arxiv_1706_03762_attention.html",
+          "sec": "Title:Attention Is All You Need",
+          "dense": 0.573,
+          "bm25": 0.0,
+          "rerank": 0.0
+        },
+        {
+          "file": "who_hand_hygiene_fact_sheet.html",
+          "sec": "General",
+          "dense": 0.394,
+          "bm25": 0.0,
+          "rerank": 0.0
+        }
+      ]
+    },
+    {
+      "question_id": "sci_attention_paper_q2",
+      "category": "Semantic paraphrasing",
+      "domain": "Scientific Research",
+      "format": "HTML",
+      "question": "What is the title of the research paper authored by Ashish Vaswani and others in this document?",
+      "expected_phrases": [
+        "Title:Attention Is All You Need"
+      ],
+      "failure_category": "Retrieval/Ranking failure (expected phrases missing in top-5)",
+      "top_retrieved": [
+        {
+          "file": "us_constitution_bill_of_rights.txt",
+          "sec": "General Content",
+          "dense": 0.379,
+          "bm25": 0.0,
+          "rerank": 0.0
+        },
+        {
+          "file": "rfc8259_json_spec.txt",
+          "sec": "General Content",
+          "dense": 0.366,
+          "bm25": 0.0,
+          "rerank": 0.0
+        },
+        {
+          "file": "rfc8259_json_spec.txt",
+          "sec": "General Content",
+          "dense": 0.365,
+          "bm25": 0.0,
+          "rerank": 0.0
+        }
+      ]
+    },
+    {
+      "question_id": "sci_attention_paper_q4",
+      "category": "Multi-part",
+      "domain": "Scientific Research",
+      "format": "HTML",
+      "question": "What primary subjects are listed for the preprint under Computer Science?",
+      "expected_phrases": [
+        "Computation and Language (cs.CL); Machine Learning (cs.LG)"
+      ],
+      "failure_category": "Retrieval/Ranking failure (expected phrases missing in top-5)",
+      "top_retrieved": [
+        {
+          "file": "arxiv_1706_03762_attention.html",
+          "sec": "Computer Science > Computation and Language",
+          "dense": 0.598,
+          "bm25": 0.0,
+          "rerank": 0.0
+        },
+        {
+          "file": "rfc8259_json_spec.txt",
+          "sec": "General Content",
+          "dense": 0.359,
+          "bm25": 0.0,
+          "rerank": 0.0
+        },
+        {
+          "file": "who_hand_hygiene_fact_sheet.html",
+          "sec": "General",
+          "dense": 0.355,
+          "bm25": 0.0,
+          "rerank": 0.0
+        }
+      ]
+    }
+  ]
+}

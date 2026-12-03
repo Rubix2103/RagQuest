@@ -1,0 +1,287 @@
+{
+  "config_name": "D_hybrid_reranked",
+  "total_questions": 20,
+  "metrics": {
+    "Recall@1": 0.643,
+    "Recall@3": 0.929,
+    "Recall@5": 0.929,
+    "Recall@10": 1.0,
+    "MRR": 0.762,
+    "NDCG@5": 0.8,
+    "NDCG@10": 0.826,
+    "Subq_Coverage": 0.875,
+    "Answer_Completeness": 0.853,
+    "Citation_Precision": 1.0,
+    "Abstention_Accuracy": 1.0,
+    "Hallucination_Rate": 0.0,
+    "Avg_Latency_s": 4.912
+  },
+  "by_domain": {
+    "Business Operations": {
+      "count": 6,
+      "recall_5": 1.0,
+      "completeness": 0.8,
+      "citation_precision": 1.0,
+      "abstention_accuracy": 1.0
+    },
+    "Legal & Licensing": {
+      "count": 7,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": 1.0
+    },
+    "Scientific Research": {
+      "count": 5,
+      "recall_5": 1.0,
+      "completeness": 0.68,
+      "citation_precision": 1.0,
+      "abstention_accuracy": 1.0
+    },
+    "Technical Documentation": {
+      "count": 2,
+      "recall_5": 0.0,
+      "completeness": 0.928,
+      "citation_precision": 1.0,
+      "abstention_accuracy": 1.0
+    }
+  },
+  "by_format": {
+    "DOCX": {
+      "count": 6,
+      "recall_5": 1.0,
+      "completeness": 0.8,
+      "citation_precision": 1.0,
+      "abstention_accuracy": 1.0
+    },
+    "MD": {
+      "count": 4,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": 1.0
+    },
+    "PDF": {
+      "count": 5,
+      "recall_5": 1.0,
+      "completeness": 0.68,
+      "citation_precision": 1.0,
+      "abstention_accuracy": 1.0
+    },
+    "TXT": {
+      "count": 5,
+      "recall_5": 0.75,
+      "completeness": 0.971,
+      "citation_precision": 1.0,
+      "abstention_accuracy": 1.0
+    }
+  },
+  "by_category": {
+    "Adversarial": {
+      "count": 3,
+      "recall_5": null,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": 1.0
+    },
+    "Direct factual": {
+      "count": 4,
+      "recall_5": 1.0,
+      "completeness": 0.562,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Missing-information abstention": {
+      "count": 3,
+      "recall_5": null,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": 1.0
+    },
+    "Multi-hop": {
+      "count": 1,
+      "recall_5": 1.0,
+      "completeness": 0.75,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Multi-part": {
+      "count": 2,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Numerical": {
+      "count": 5,
+      "recall_5": 0.8,
+      "completeness": 0.891,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    },
+    "Semantic paraphrasing": {
+      "count": 2,
+      "recall_5": 1.0,
+      "completeness": 0.8,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    }
+  },
+  "by_difficulty": {
+    "easy": {
+      "count": 9,
+      "recall_5": 0.875,
+      "completeness": 0.745,
+      "citation_precision": 1.0,
+      "abstention_accuracy": 1.0
+    },
+    "hard": {
+      "count": 7,
+      "recall_5": 1.0,
+      "completeness": 0.964,
+      "citation_precision": 1.0,
+      "abstention_accuracy": 1.0
+    },
+    "medium": {
+      "count": 4,
+      "recall_5": 1.0,
+      "completeness": 0.9,
+      "citation_precision": 1.0,
+      "abstention_accuracy": 1.0
+    }
+  },
+  "by_doc_length": {
+    "long": {
+      "count": 7,
+      "recall_5": 0.8,
+      "completeness": 0.751,
+      "citation_precision": 1.0,
+      "abstention_accuracy": 1.0
+    },
+    "medium": {
+      "count": 10,
+      "recall_5": 1.0,
+      "completeness": 0.88,
+      "citation_precision": 1.0,
+      "abstention_accuracy": 1.0
+    },
+    "short": {
+      "count": 3,
+      "recall_5": 1.0,
+      "completeness": 1.0,
+      "citation_precision": 1.0,
+      "abstention_accuracy": null
+    }
+  },
+  "failures_count": 3,
+  "failures": [
+    {
+      "question_id": "tech_rfc9110_http_q3",
+      "category": "Numerical",
+      "domain": "Technical Documentation",
+      "format": "TXT",
+      "question": "Which specific RFC numbers are obsoleted by RFC 9110 according to the document metadata?",
+      "expected_answer": "RFCs 2818, 7231, 7232, 7233, 7235, 7538, 7615, 7694, and portions of 7230.",
+      "actual_answer": "According to the document metadata, RFC 9110 obsoletes the following RFC numbers: 2818, 7230, 7231, 7232, 7233, 7235, 7538, 7615, and 7694 [rfc9110_http_semantics_excerpt.txt, p. 1, Section: General Content; rfc9110_http_semantics_excerpt.txt, p. 2, Section: General Content]. \n\nAdditionally, the doc",
+      "expected_phrases": [
+        "obsoletes: 2818, 7230, 7231, 7232, 7233, 7235"
+      ],
+      "failure_category": "Generation/Completeness failure (evidence retrieved but omitted in answer)",
+      "top_retrieved": [
+        {
+          "file": "rfc9110_http_semantics_excerpt.txt",
+          "sec": "General Content",
+          "dense": 0.744,
+          "bm25": 0.593,
+          "rerank": 0.999
+        },
+        {
+          "file": "rfc9110_http_semantics_excerpt.txt",
+          "sec": "General Content",
+          "dense": 0.6,
+          "bm25": 1.0,
+          "rerank": 0.998
+        },
+        {
+          "file": "rfc9110_http_semantics_excerpt.txt",
+          "sec": "General Content",
+          "dense": 0.689,
+          "bm25": 0.879,
+          "rerank": 0.011
+        }
+      ]
+    },
+    {
+      "question_id": "sci_arxiv_rag_paper_q1",
+      "category": "Direct factual",
+      "domain": "Scientific Research",
+      "format": "PDF",
+      "question": "What model is used as the parametric memory generator in the RAG architecture?",
+      "expected_answer": "BART (or pre-trained seq2seq transformer / BART-large)",
+      "actual_answer": "In the RAG architecture, a pre-trained seq2seq transformer (specifically BART) is used as the parametric memory generator [arxiv_2005_11401_rag.pdf, p. 2, Section: 2].",
+      "expected_phrases": [
+        "seq2seq model (BART [32])"
+      ],
+      "failure_category": "Generation/Completeness failure (evidence retrieved but omitted in answer)",
+      "top_retrieved": [
+        {
+          "file": "arxiv_2005_11401_rag.pdf",
+          "sec": "2",
+          "dense": 0.664,
+          "bm25": 0.879,
+          "rerank": 0.998
+        },
+        {
+          "file": "arxiv_2005_11401_rag.pdf",
+          "sec": "2",
+          "dense": 0.553,
+          "bm25": 1.0,
+          "rerank": 0.997
+        },
+        {
+          "file": "arxiv_2005_11401_rag.pdf",
+          "sec": "6",
+          "dense": 0.703,
+          "bm25": 0.0,
+          "rerank": 0.996
+        }
+      ]
+    },
+    {
+      "question_id": "biz_expense_docx_q1",
+      "category": "Direct factual",
+      "domain": "Business Operations",
+      "format": "DOCX",
+      "question": "What is the daily meal per diem cap for domestic travel?",
+      "expected_answer": "$65 per day",
+      "actual_answer": "The daily meal per diem cap for domestic travel is $65 per day [global_travel_expense_policy.docx, p. 1, Section: 1. Daily Meal Allowances].",
+      "expected_phrases": [
+        "capped at $65 per day"
+      ],
+      "failure_category": "Generation/Completeness failure (evidence retrieved but omitted in answer)",
+      "top_retrieved": [
+        {
+          "file": "global_travel_expense_policy.docx",
+          "sec": "1. Daily Meal Allowances",
+          "dense": 0.797,
+          "bm25": 1.0,
+          "rerank": 1.0
+        },
+        {
+          "file": "global_travel_expense_policy.docx",
+          "sec": "Global Corporate Travel & Expense Policy",
+          "dense": 0.21,
+          "bm25": 0.23,
+          "rerank": 0.0
+        },
+        {
+          "file": "global_travel_expense_policy.docx",
+          "sec": "2. Airfare & Lodging",
+          "dense": 0.293,
+          "bm25": 0.0,
+          "rerank": 0.0
+        }
+      ]
+    }
+  ]
+}

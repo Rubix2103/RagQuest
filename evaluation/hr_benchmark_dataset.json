@@ -1,0 +1,90 @@
+[
+  {
+    "id": "A1_probation",
+    "category": "A_Direct_Retrieval",
+    "question": "What is the probationary period and can it be extended?",
+    "expected_phrases": ["three calendar months", "extended by a further 3 months"],
+    "should_abstain": false
+  },
+  {
+    "id": "A2_verbal_warning",
+    "category": "A_Direct_Retrieval",
+    "question": "How long does a verbal warning remain active?",
+    "expected_phrases": ["6 months"],
+    "should_abstain": false
+  },
+  {
+    "id": "B1_first_written_warning",
+    "category": "B_Numerical_Retrieval",
+    "question": "How long does a first written warning remain active, and how long does a final written warning remain active?",
+    "expected_phrases": ["12 months", "18 months"],
+    "should_abstain": false
+  },
+  {
+    "id": "B2_warning_letter_deadline",
+    "category": "B_Numerical_Retrieval",
+    "question": "Within how many days must a warning letter be issued, and what is the appeal deadline and appeal arrangement timeline?",
+    "expected_phrases": ["7 days", "10 days", "20 working days"],
+    "should_abstain": false
+  },
+  {
+    "id": "B3_gift_threshold",
+    "category": "B_Numerical_Retrieval",
+    "question": "What is the monetary threshold for accepting trivial gifts from suppliers?",
+    "expected_phrases": ["less than $20"],
+    "should_abstain": false
+  },
+  {
+    "id": "C1_drug_alcohol_disciplinary",
+    "category": "C_Multi_Hop",
+    "question": "How does the Drug and Alcohol Abuse Policy interact with the Disciplinary Procedure, and what happens on a second vs third referral?",
+    "expected_phrases": ["suspend application of the Disciplinary Procedure", "second referral", "Third and subsequent referrals are not permissible"],
+    "should_abstain": false
+  },
+  {
+    "id": "C2_bullying_investigation",
+    "category": "C_Multi_Hop",
+    "question": "How are formal bullying and harassment complaints investigated, and what outcomes can follow if upheld?",
+    "expected_phrases": ["impartial manager", "Dismissal", "formal warning", "redeployment"],
+    "should_abstain": false
+  },
+  {
+    "id": "D1_complex_multipart",
+    "category": "D_Complex_Multi_Part",
+    "question": "Explain the probation period, appraisal process, warning durations, appeal timelines, annual leave entitlement, gift threshold, salary structure, and official organisation name.",
+    "expected_phrases": [
+      "three calendar months",
+      "annual formal meeting",
+      "6 months",
+      "12 months",
+      "18 months",
+      "10 days",
+      "20 working days",
+      "twenty (20) days annual leave",
+      "less than $20",
+      "<Organisation>"
+    ],
+    "should_abstain": false
+  },
+  {
+    "id": "E1_maternity_leave_absent",
+    "category": "E_Abstention",
+    "question": "What is the paid maternity leave duration and eligibility criteria in the policy manual?",
+    "expected_phrases": [],
+    "should_abstain": true
+  },
+  {
+    "id": "E2_salary_structure_absent",
+    "category": "E_Abstention",
+    "question": "What are the exact salary bands and bonus percentages for each job grade?",
+    "expected_phrases": [],
+    "should_abstain": true
+  },
+  {
+    "id": "F1_edge_19_gift_card_and_dinner",
+    "category": "F_Edge_Case",
+    "question": "A supplier offers an employee a $19 gift card during working hours. The employee also receives an invitation to an expensive dinner outside working hours. What can they accept, and what approvals are required?",
+    "expected_phrases": ["less than $20", "Department Manager", "outside normal working hours"],
+    "should_abstain": false
+  }
+]

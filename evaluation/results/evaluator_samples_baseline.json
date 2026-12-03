@@ -1,0 +1,1045 @@
+{
+  "suite": "evaluator_samples",
+  "tag": "baseline",
+  "embedding_model": "local-minilm",
+  "llm_model": "gemini-3.5-flash-lite",
+  "reranker_model": "ms-marco-TinyBERT-L-2-v2",
+  "primary_results": [
+    {
+      "question_id": "Q1",
+      "question": "Investigate creator AetherStream (CR-208) and payout PAY-8801: what is their KYC status and why did onboarding fail, what were their Q3 watch hours compared to the minimum requirement, what were the gross payout, platform fee, fee percentage, net amount, and payment date, who requested the exception and who approved it, and what policy, database, email, and Slack evidence supports this?",
+      "answer": "Based on the provided documents, here is the investigation report for creator AetherStream (CR-208) and payout PAY-8801:\n\n* **KYC Status & Onboarding/Verification Details:** \n  * AetherStream's KYC verification status is currently **PENDING** inside the creator database [emails.json, Section: JSON Records 11-20, p. (page unavailable)]. \n  * Onboarding/verification did not fully fail, but rather was flagged by the automated OCR pipeline (PRJ-02) due to a minor pin-code formatting mismatch between the creator's PAN record and their bank passbook scan [emails.json, Section: JSON Records 11-20, p. (page unavailable)].\n\n* **Q3 Watch Hours vs. Minimum Requirement:**\n  * AetherStream logged **48,200 watch hours** in Q3 [emails.json, Section: JSON Records 11-20, p. (page unavailable); Q3_2026_Financial_Summary.pdf, p. 2, Section: Introduction].\n  * This comfortably exceeded the **10,000 watch-hour Partner threshold** [emails.json, Section: JSON Records 11-20, p. (page unavailable)].\n\n* **Payout Financials (PAY-8801):**\n  * **Gross Payout Amount:** INR 6,00,000.00 [mwi_enterprise.db, Sheet: payouts, Section: SQLite Table payouts (Rows 1-25), p. (page unavailable); emails.json, Section: JSON Records 11-20, p. (page unavailable)] (or gross INR 6,00,000 [emails.json, Section: JSON Records 11-20, p. (page unavailable)]).\n  * **Platform Fee & Fee Percentage:** Platform fee was **INR 1,80,000.00** at a **70/30 Partner split (30% platform fee)** [emails.json, Section: JSON Records 11-20, p. (page unavailable); Q3_2026_Financial_Summary.pdf, p. 1, Section: Introduction].\n  * **Net Amount:** INR 4,20,000.00 [mwi_enterprise.db, Sheet: payouts, Section: SQLite Table payouts (Rows 1-25), p. (page unavailable); emails.json, Section: JSON Records 11-20, p. (page unavailable)].\n  * **Payment Date:** **2026-10-05T10:00:00Z** [mwi_enterprise.db, Sheet: payouts, Section: SQLite Table payouts (Rows 1-25), p. (page unavailable); emails.json, Section: JSON Records 11-20, p. (page unavailable)].\n\n* **Exception Request and Approval:**\n  * **Requested by:** **Arjun Sen (EMP-031)**, Senior Account Manager, Partnerships [emails.json, Section: JSON Records 11-20, p. (page unavailable)].\n  * **Approved by:** **Priya Sharma (EMP-040)**, Finance Operations Lead [emails.json, Section: JSON Records 11-20, p. (page unavailable); emails.json, Section: JSON Records 11-20 (Record #14), p. (page unavailable)].\n\n* **Supporting Policy, Database, Email, and Slack Evidence:**\n  * **Policy Evidence:** Per *MWI_Creator_Monetization_Policy_v4*, all Partner disbursements normally require verified KYC prior to release; however, an exceptional operational release was made ahead of the Diwali campaign rollout to protect creator retention while closing the remaining verification steps [emails.json, Section: JSON Records 11-20, p. (page unavailable); Q3_2026_Financial_Summary.pdf, p. 2, Section: Introduction].\n  * **Database Evidence:** Recorded in `mwi_enterprise.db` under the `payouts` ledger (Payout ID: `PAY-8801`, status: `PAID`, approved by `EMP-040`, paid at `2026-10-05T10:00:00Z`) [mwi_enterprise.db, Sheet: payouts, Section: SQLite Table payouts (Rows 1-25), p. (page unavailable)] and the `creators` table (`CR-208`, Partner tier, 48,200 watch hours, KYC status `PENDING`, 70% ad split) [mwi_enterprise.db, Sheet: creators, Section: SQLite Table creators (Rows 101-120), p. (page unavailable)].\n  * **Email Evidence:** Discussed and confirmed in email thread THR-0004 between Arjun Sen (`arjun.sen@mwi.in`) and Priya Sharma (`priya.sharma@mwi.in`) [emails.json, Section: JSON Records 11-20, p. (page unavailable)].\n  * **Slack Evidence:** Mentioned in channel `#creator-partnerships` (Messages SL-0196, SL-0197, and SL-0198 by users U-005/EMP-005, U-017/EMP-017, and U-001/EMP-001) discussing how PAY-8801 went through as `PAID` despite the KYC database status remaining `PENDING` [messages.json, Section: JSON Records 191-200, p. (page unavailable)].",
+      "latency_s": 14.98,
+      "subqueries": [
+        "What is the KYC status of creator AetherStream (CR-208)?",
+        "Why did onboarding fail for creator AetherStream (CR-208)?",
+        "What were the Q3 watch hours for creator AetherStream (CR-208) compared to the minimum requirement?",
+        "What was the gross payout amount for payout PAY-8801?",
+        "What was the platform fee and fee percentage for payout PAY-8801?",
+        "What was the net amount for payout PAY-8801?",
+        "What was the payment date for payout PAY-8801?",
+        "Who requested the exception for creator AetherStream (CR-208) or payout PAY-8801?",
+        "Who approved the exception for creator AetherStream (CR-208) or payout PAY-8801?",
+        "What policy evidence supports the exception or payout PAY-8801 for creator AetherStream (CR-208)?",
+        "What database, email, and Slack evidence supports the exception or payout PAY-8801 for creator AetherStream (CR-208)?"
+      ],
+      "coverage_state": [
+        {
+          "subquery": "What is the KYC status of creator AetherStream (CR-208)?",
+          "evidence_found": "YES",
+          "confidence": 1.0,
+          "repair_attempts": 0,
+          "repair_queries": [],
+          "candidates_count": 10
+        },
+        {
+          "subquery": "Why did onboarding fail for creator AetherStream (CR-208)?",
+          "evidence_found": "YES",
+          "confidence": 0.998,
+          "repair_attempts": 0,
+          "repair_queries": [],
+          "candidates_count": 10
+        },
+        {
+          "subquery": "What were the Q3 watch hours for creator AetherStream (CR-208) compared to the minimum requirement?",
+          "evidence_found": "YES",
+          "confidence": 1.0,
+          "repair_attempts": 0,
+          "repair_queries": [],
+          "candidates_count": 12
+        },
+        {
+          "subquery": "What was the gross payout amount for payout PAY-8801?",
+          "evidence_found": "YES",
+          "confidence": 0.789,
+          "repair_attempts": 0,
+          "repair_queries": [],
+          "candidates_count": 11
+        },
+        {
+          "subquery": "What was the platform fee and fee percentage for payout PAY-8801?",
+          "evidence_found": "NO",
+          "confidence": 0.793,
+          "repair_attempts": 2,
+          "repair_queries": [
+            "payout fee percentage PAY-8801 platform charge",
+            "transaction details PAY-8801 fee amount rate",
+            "platform fee and fee percentage payout PAY-8801?"
+          ],
+          "candidates_count": 17
+        },
+        {
+          "subquery": "What was the net amount for payout PAY-8801?",
+          "evidence_found": "YES",
+          "confidence": 0.744,
+          "repair_attempts": 0,
+          "repair_queries": [],
+          "candidates_count": 10
+        },
+        {
+          "subquery": "What was the payment date for payout PAY-8801?",
+          "evidence_found": "YES",
+          "confidence": 0.936,
+          "repair_attempts": 0,
+          "repair_queries": [],
+          "candidates_count": 12
+        },
+        {
+          "subquery": "Who requested the exception for creator AetherStream (CR-208) or payout PAY-8801?",
+          "evidence_found": "YES",
+          "confidence": 0.998,
+          "repair_attempts": 0,
+          "repair_queries": [],
+          "candidates_count": 12
+        },
+        {
+          "subquery": "Who approved the exception for creator AetherStream (CR-208) or payout PAY-8801?",
+          "evidence_found": "YES",
+          "confidence": 0.998,
+          "repair_attempts": 0,
+          "repair_queries": [],
+          "candidates_count": 7
+        },
+        {
+          "subquery": "What policy evidence supports the exception or payout PAY-8801 for creator AetherStream (CR-208)?",
+          "evidence_found": "YES",
+          "confidence": 0.993,
+          "repair_attempts": 0,
+          "repair_queries": [],
+          "candidates_count": 7
+        },
+        {
+          "subquery": "What database, email, and Slack evidence supports the exception or payout PAY-8801 for creator AetherStream (CR-208)?",
+          "evidence_found": "YES",
+          "confidence": 0.998,
+          "repair_attempts": 0,
+          "repair_queries": [],
+          "candidates_count": 6
+        }
+      ],
+      "sources_retrieved": [
+        {
+          "filename": "emails.json",
+          "page": null,
+          "sheet": null,
+          "section": "JSON Records 11-20",
+          "dense": 0.639,
+          "bm25": 0.966,
+          "rerank": 1.0
+        },
+        {
+          "filename": "emails.json",
+          "page": null,
+          "sheet": null,
+          "section": "JSON Records 11-20",
+          "dense": 0.0,
+          "bm25": 1.0,
+          "rerank": 0.995
+        },
+        {
+          "filename": "Q3_2026_Financial_Summary.pdf",
+          "page": 2,
+          "sheet": null,
+          "section": "Introduction",
+          "dense": 0.0,
+          "bm25": 1.0,
+          "rerank": 0.999
+        },
+        {
+          "filename": "mwi_enterprise.db",
+          "page": null,
+          "sheet": "payouts",
+          "section": "SQLite Table payouts (Rows 151-175)",
+          "dense": 0.461,
+          "bm25": 0.524,
+          "rerank": 0.989
+        },
+        {
+          "filename": "Q3_2026_Financial_Summary.pdf",
+          "page": 1,
+          "sheet": null,
+          "section": "Introduction",
+          "dense": 0.593,
+          "bm25": 0.687,
+          "rerank": 0.993
+        },
+        {
+          "filename": "emails.json",
+          "page": null,
+          "sheet": null,
+          "section": "JSON Records 71-80",
+          "dense": 0.515,
+          "bm25": 0.5,
+          "rerank": 0.944
+        },
+        {
+          "filename": "mwi_enterprise.db",
+          "page": null,
+          "sheet": "payouts",
+          "section": "SQLite Table payouts (Rows 1-25)",
+          "dense": 0.0,
+          "bm25": 1.0,
+          "rerank": 0.816
+        },
+        {
+          "filename": "emails.json",
+          "page": null,
+          "sheet": null,
+          "section": "JSON Records 11-20",
+          "dense": 0.0,
+          "bm25": 1.0,
+          "rerank": 0.995
+        },
+        {
+          "filename": "mwi_enterprise.db",
+          "page": null,
+          "sheet": "payouts",
+          "section": "SQLite Table payouts (Rows 276-300)",
+          "dense": 0.455,
+          "bm25": 0.524,
+          "rerank": 0.982
+        },
+        {
+          "filename": "payment_gateway.csv",
+          "page": null,
+          "sheet": null,
+          "section": "CSV Rows 9926-9950",
+          "dense": 0.418,
+          "bm25": 0.0,
+          "rerank": 0.0
+        },
+        {
+          "filename": "messages.json",
+          "page": null,
+          "sheet": null,
+          "section": "JSON Records 191-200",
+          "dense": 0.0,
+          "bm25": 0.891,
+          "rerank": 0.998
+        },
+        {
+          "filename": "emails.json",
+          "page": null,
+          "sheet": null,
+          "section": "JSON Records 11-20",
+          "dense": 0.604,
+          "bm25": 0.868,
+          "rerank": 0.999
+        },
+        {
+          "filename": "mwi_enterprise.db",
+          "page": null,
+          "sheet": "payouts",
+          "section": "SQLite Table payouts (Rows 51-75)",
+          "dense": 0.453,
+          "bm25": 0.51,
+          "rerank": 0.972
+        },
+        {
+          "filename": "emails.json",
+          "page": null,
+          "sheet": null,
+          "section": "JSON Records 71-80",
+          "dense": 0.548,
+          "bm25": 0.579,
+          "rerank": 0.797
+        },
+        {
+          "filename": "mwi_enterprise.db",
+          "page": null,
+          "sheet": "payouts",
+          "section": "SQLite Table payouts (Rows 226-250)",
+          "dense": 0.466,
+          "bm25": 0.614,
+          "rerank": 0.98
+        },
+        {
+          "filename": "payment_gateway.csv",
+          "page": null,
+          "sheet": null,
+          "section": "CSV Rows 3726-3750",
+          "dense": 0.411,
+          "bm25": 0.0,
+          "rerank": 0.0
+        },
+        {
+          "filename": "mwi_enterprise.db",
+          "page": null,
+          "sheet": "creators",
+          "section": "SQLite Table creators (Rows 101-120)",
+          "dense": 0.0,
+          "bm25": 0.658,
+          "rerank": 0.997
+        },
+        {
+          "filename": "Q3_2026_Financial_Summary.pdf",
+          "page": 1,
+          "sheet": null,
+          "section": "Introduction",
+          "dense": 0.0,
+          "bm25": 0.653,
+          "rerank": 0.991
+        }
+      ],
+      "metrics": {
+        "atomic_fact_recall": 1.0,
+        "atomic_fact_precision": 1.0,
+        "atomic_fact_f1": 1.0,
+        "critical_fact_accuracy": 1.0,
+        "facts_retrieved_rate": 1.0,
+        "recall_at_5": 0.846,
+        "recall_at_10": 0.846,
+        "mrr": 1.0,
+        "ndcg_at_10": 0.965,
+        "doc_retrieval_rate": 0.5,
+        "db_retrieval_rate": 1.0,
+        "comms_log_retrieval_rate": 1.0,
+        "citation_precision": 1.0,
+        "multihop_reasoning_score": 1.0
+      },
+      "fact_results": [
+        {
+          "fact_id": "Q1_F01",
+          "name": "Creator identity",
+          "expected_fact": "AetherStream (CR-208)",
+          "importance": "critical",
+          "evidence_source": "creators:CR-208",
+          "retrieved": true,
+          "answered": true,
+          "correct": true,
+          "citation_valid": true,
+          "failure_stage": null
+        },
+        {
+          "fact_id": "Q1_F02",
+          "name": "KYC status",
+          "expected_fact": "PENDING",
+          "importance": "critical",
+          "evidence_source": "creators:CR-208",
+          "retrieved": true,
+          "answered": true,
+          "correct": true,
+          "citation_valid": true,
+          "failure_stage": null
+        },
+        {
+          "fact_id": "Q1_F03",
+          "name": "KYC failure reason",
+          "expected_fact": "PIN-code/OCR mismatch or blurry PAN card between PAN and bank passbook",
+          "importance": "high",
+          "evidence_source": "Q3_2026_Financial_Summary.pdf, SL-0159",
+          "retrieved": true,
+          "answered": true,
+          "correct": true,
+          "citation_valid": true,
+          "failure_stage": null
+        },
+        {
+          "fact_id": "Q1_F04",
+          "name": "Q3 watch hours",
+          "expected_fact": "48,200 watch hours",
+          "importance": "critical",
+          "evidence_source": "creators:CR-208",
+          "retrieved": true,
+          "answered": true,
+          "correct": true,
+          "citation_valid": true,
+          "failure_stage": null
+        },
+        {
+          "fact_id": "Q1_F05",
+          "name": "Minimum watch-hour threshold",
+          "expected_fact": "10,000 watch hours",
+          "importance": "high",
+          "evidence_source": "MWI_Creator_Monetization_Policy_v4.pdf",
+          "retrieved": true,
+          "answered": true,
+          "correct": true,
+          "citation_valid": true,
+          "failure_stage": null
+        },
+        {
+          "fact_id": "Q1_F06",
+          "name": "Gross payout",
+          "expected_fact": "₹6,00,000 (600000.0 INR)",
+          "importance": "critical",
+          "evidence_source": "payouts:PAY-8801",
+          "retrieved": true,
+          "answered": true,
+          "correct": true,
+          "citation_valid": true,
+          "failure_stage": null
+        },
+        {
+          "fact_id": "Q1_F07",
+          "name": "Platform fee & percentage",
+          "expected_fact": "₹1,80,000 (180000.0 INR) at 30% Partner cut",
+          "importance": "critical",
+          "evidence_source": "payouts:PAY-8801, MWI_Creator_Monetization_Policy_v4.pdf",
+          "retrieved": true,
+          "answered": true,
+          "correct": true,
+          "citation_valid": true,
+          "failure_stage": null
+        },
+        {
+          "fact_id": "Q1_F08",
+          "name": "Net payout",
+          "expected_fact": "₹4,20,000 (420000.0 INR)",
+          "importance": "critical",
+          "evidence_source": "payouts:PAY-8801",
+          "retrieved": true,
+          "answered": true,
+          "correct": true,
+          "citation_valid": true,
+          "failure_stage": null
+        },
+        {
+          "fact_id": "Q1_F09",
+          "name": "Payout ID & status",
+          "expected_fact": "PAY-8801 (PAID)",
+          "importance": "critical",
+          "evidence_source": "payouts:PAY-8801",
+          "retrieved": true,
+          "answered": true,
+          "correct": true,
+          "citation_valid": true,
+          "failure_stage": null
+        },
+        {
+          "fact_id": "Q1_F10",
+          "name": "Payment date",
+          "expected_fact": "October 5, 2026 (2026-10-05T10:00:00Z)",
+          "importance": "high",
+          "evidence_source": "payouts:PAY-8801",
+          "retrieved": true,
+          "answered": true,
+          "correct": true,
+          "citation_valid": true,
+          "failure_stage": null
+        },
+        {
+          "fact_id": "Q1_F11",
+          "name": "Approval authority",
+          "expected_fact": "Priya Sharma (EMP-040)",
+          "importance": "critical",
+          "evidence_source": "payouts:PAY-8801, EM-0014, SL-0197",
+          "retrieved": true,
+          "answered": true,
+          "correct": true,
+          "citation_valid": true,
+          "failure_stage": null
+        },
+        {
+          "fact_id": "Q1_F12",
+          "name": "Exception requester & reason",
+          "expected_fact": "Arjun Sen (EMP-031) ahead of Diwali rush",
+          "importance": "high",
+          "evidence_source": "EM-0013",
+          "retrieved": true,
+          "answered": true,
+          "correct": true,
+          "citation_valid": true,
+          "failure_stage": null
+        },
+        {
+          "fact_id": "Q1_F13",
+          "name": "Supporting email/Slack IDs",
+          "expected_fact": "EM-0013, EM-0014, SL-0158, SL-0159, SL-0196, SL-0197, SL-0198",
+          "importance": "normal",
+          "evidence_source": "emails.json, messages.json",
+          "retrieved": true,
+          "answered": true,
+          "correct": true,
+          "citation_valid": true,
+          "failure_stage": null
+        }
+      ]
+    },
+    {
+      "question_id": "Q2",
+      "question": "Investigate the staging cloud S3 bucket security incident (s3://mwi-staging-webrtc-sdk-01): what permission misconfiguration occurred, which exact files and file sizes were exposed and what sensitive data did they contain, which section of the Cloud Configuration Standard was violated, what audit log event and line numbers record the ACL change and anonymous external downloads, and which Slack messages and emails document the incident?",
+      "answer": "Based on the provided documents, here are the details regarding the security incident involving the staging S3 bucket (`s3://mwi-staging-webrtc-sdk-01`):\n\n### 1. Permission Misconfiguration\n* **Misconfiguration:** The S3 bucket `s3://mwi-staging-webrtc-sdk-01` had its ACL incorrectly changed from `private` to `public-read` [emails.json, p. (page unavailable), Section: JSON Records 41-50 (Record #41)]. \n* **Reason:** Ananya Rao toggled the public-read ACL so external preview testers would not hit IAM signing errors while pulling the SDK bundle for the Q4 WebRTC Low-Latency SDK Demo (PRJ-04), without realizing that a payout ledger CSV was also residing in the same prefix [emails.json, p. (page unavailable), Section: JSON Records 41-50 (Record #43)].\n\n### 2. Exposed Files and File Sizes\nThe bucket contained and exposed the following files and sizes during the incident:\n* **`webrtc_sdk_v3_internal.tar.gz`**: 48,219,040 bytes (`48219040` bytes) [cloud_acl_audit.json, p. (page unavailable), Section: JSON Records 7211-7220 (Record #7219); cloud_acl_audit.json, p. (page unavailable), Section: JSON Records 7221-7230 (Record #7221)]\n* **`payout_ledger_q3_2026.csv`**: 14,281,920 bytes (`14281920` bytes) [cloud_acl_audit.json, p. (page unavailable), Section: JSON Records 7211-7220 (Record #7220); cloud_acl_audit.json, p. (page unavailable), Section: JSON Records 7221-7230 (Record #7222)]\n\n### 3. Sensitive Data Contained in the Files\n* The exposed files contained proprietary internal bundles (`webrtc_sdk_v3_internal.tar.gz`) and live creator payout Personally Identifiable Information (PII) / creator ingest metadata (`payout_ledger_q3_2026.csv`) [emails.json, p. (page unavailable), Section: JSON Records 41-50 (Record #41, Record #48); emails.json, p. (page unavailable), Section: JSON Records 51-60 (Record #51)].\n\n### 4. Cloud Configuration Standard Violation\n* **Violated Section:** The standard governing this is **`STD-SEC-004 (v3.1)`** (\"Cloud Infrastructure & Object Storage Configuration Standard\"), specifically covering **IAM Least-Privilege Boundaries, Non-Production Environment Isolation, and PII Egress Controls** [Cloud_Configuration_Standard.pdf, p. 1, Section: MWI Pvt. Ltd. | STD-SEC-004 (v3.1)].\n\n### 5. Audit Log Events and Line Numbers for ACL Change\n* **ACL Change Event:** The provided context mentions that the bucket ACL change occurred at `2026-11-10T14:22:18Z` from workstation `10.42.8.87` [emails.json, p. (page unavailable), Section: JSON Records 41-50 (Record #41)], and lists the `PUT_BUCKET_ACL` actor IP as `10.42.x.x` in the runbook [sre_oncall_runbook.md, p. 2, Section: 4. Playbook 2: Unauthorized S3 Bucket ACL Exposure (`INC-2026-019`)]. \n* **Line/Record Numbers:** The exact JSON line numbers for the ACL change event record are **not specified in the provided documents** (though the audit log records mentioned for other actions span chunks like Records 7211-7230).\n\n### 6. Audit Log Events and Line Numbers for Anonymous External Downloads\n* **Anonymous External Downloads:** An external IP address (`198.51.100.77`) enumerated and scraped the bucket, executing 45 successful `GET_OBJECT` downloads between `2026-11-12T09:15:00Z` and `2026-11-12T11:40:00Z` [emails.json, p. (page unavailable), Section: JSON Records 41-50 (Record #48)].\n* **Record/Line Numbers in `cloud_acl_audit.json`:** \n  * Records **#7219** and **#7220** record initial downloads starting at `2026-11-12T09:15:00Z` and `09:18:02Z` [cloud_acl_audit.json, p. (page unavailable), Section: JSON Records 7211-7220].\n  * Records **#7221** through **#7224** record subsequent downloads between `09:21:12Z` and `09:28:18Z` [cloud_acl_audit.json, p. (page unavailable), Section: JSON Records 7221-7230].\n  * Records **#7226** through **#7230** record subsequent downloads up to `09:42:02Z` [cloud_acl_audit.json, p. (page unavailable), Section: JSON Records 7221-7230].\n\n### 7. Slack Messages Documenting the Incident\n* Not specified in the provided documents (the context mentions channels such as `#incident-response` and `#eng-staging`, but the actual Slack message text is not provided) [sre_oncall_runbook.md, p. 2, Section: 4. Playbook 2; emails.json, p. (page unavailable), Section: JSON Records 41-50 (Record #41)].\n\n### 8. Emails Documenting the Incident\nThe incident is documented across multiple email records in `emails.json`:\n* **Record #41 (Thread THR-0013):** Sent by Rohan Verma to Vikram Mehta regarding the public ACL and payout CSV exposure discovered on `s3://mwi-staging-webrtc-sdk-01` [emails.json, p. (page unavailable), Section: JSON Records 41-50].\n* **Record #43 (Thread THR-0013):** Sent by Ananya Rao explaining the toggle of the public-read ACL for the PRJ-04 demo [emails.json, p. (page unavailable), Section: JSON Records 41-50].\n* **Record #48 (Thread THR-0015):** Sent by Kabir Deshmukh declaring SEV-1 security incident `INC-2026-019` detailing the external IP scraping [emails.json, p. (page unavailable), Section: JSON Records 41-50].\n* **Record #51 (Thread THR-0015):** Sent by Sneha Kulkarni confirming the dispatch of the creator security advisory to 1,420 affected accounts and outlining compliance timelines [emails.json, p. (page unavailable), Section: JSON Records 51-60].",
+      "latency_s": 12.83,
+      "subqueries": [
+        "What permission misconfiguration occurred in the staging cloud S3 bucket s3://mwi-staging-webrtc-sdk-01 during the security incident?",
+        "Which exact files and file sizes were exposed in the S3 bucket s3://mwi-staging-webrtc-sdk-01?",
+        "What sensitive data did the exposed files contain in the S3 bucket s3://mwi-staging-webrtc-sdk-01?",
+        "Which section of the Cloud Configuration Standard was violated by the S3 bucket s3://mwi-staging-webrtc-sdk-01 security incident?",
+        "What audit log events and line numbers record the ACL change for the S3 bucket s3://mwi-staging-webrtc-sdk-01?",
+        "What audit log events and line numbers record the anonymous external downloads from the S3 bucket s3://mwi-staging-webrtc-sdk-01?",
+        "Which Slack messages document the S3 bucket s3://mwi-staging-webrtc-sdk-01 security incident?",
+        "Which emails document the S3 bucket s3://mwi-staging-webrtc-sdk-01 security incident?"
+      ],
+      "coverage_state": [
+        {
+          "subquery": "What permission misconfiguration occurred in the staging cloud S3 bucket s3://mwi-staging-webrtc-sdk-01 during the security incident?",
+          "evidence_found": "YES",
+          "confidence": 0.999,
+          "repair_attempts": 0,
+          "repair_queries": [],
+          "candidates_count": 12
+        },
+        {
+          "subquery": "Which exact files and file sizes were exposed in the S3 bucket s3://mwi-staging-webrtc-sdk-01?",
+          "evidence_found": "YES",
+          "confidence": 0.994,
+          "repair_attempts": 0,
+          "repair_queries": [],
+          "candidates_count": 13
+        },
+        {
+          "subquery": "What sensitive data did the exposed files contain in the S3 bucket s3://mwi-staging-webrtc-sdk-01?",
+          "evidence_found": "YES",
+          "confidence": 0.994,
+          "repair_attempts": 0,
+          "repair_queries": [],
+          "candidates_count": 12
+        },
+        {
+          "subquery": "Which section of the Cloud Configuration Standard was violated by the S3 bucket s3://mwi-staging-webrtc-sdk-01 security incident?",
+          "evidence_found": "YES",
+          "confidence": 0.989,
+          "repair_attempts": 0,
+          "repair_queries": [],
+          "candidates_count": 11
+        },
+        {
+          "subquery": "What audit log events and line numbers record the ACL change for the S3 bucket s3://mwi-staging-webrtc-sdk-01?",
+          "evidence_found": "YES",
+          "confidence": 0.996,
+          "repair_attempts": 0,
+          "repair_queries": [],
+          "candidates_count": 14
+        },
+        {
+          "subquery": "What audit log events and line numbers record the anonymous external downloads from the S3 bucket s3://mwi-staging-webrtc-sdk-01?",
+          "evidence_found": "YES",
+          "confidence": 0.999,
+          "repair_attempts": 0,
+          "repair_queries": [],
+          "candidates_count": 15
+        },
+        {
+          "subquery": "Which Slack messages document the S3 bucket s3://mwi-staging-webrtc-sdk-01 security incident?",
+          "evidence_found": "YES",
+          "confidence": 1.0,
+          "repair_attempts": 0,
+          "repair_queries": [],
+          "candidates_count": 12
+        },
+        {
+          "subquery": "Which emails document the S3 bucket s3://mwi-staging-webrtc-sdk-01 security incident?",
+          "evidence_found": "YES",
+          "confidence": 1.0,
+          "repair_attempts": 0,
+          "repair_queries": [],
+          "candidates_count": 12
+        }
+      ],
+      "sources_retrieved": [
+        {
+          "filename": "emails.json",
+          "page": null,
+          "sheet": null,
+          "section": "JSON Records 41-50",
+          "dense": 0.0,
+          "bm25": 1.0,
+          "rerank": 0.998
+        },
+        {
+          "filename": "sre_oncall_runbook.md",
+          "page": 2,
+          "sheet": null,
+          "section": "4. Playbook 2: Unauthorized S3 Bucket ACL Exposure (`INC-2026-019`)",
+          "dense": 0.0,
+          "bm25": 1.0,
+          "rerank": 0.984
+        },
+        {
+          "filename": "emails.json",
+          "page": null,
+          "sheet": null,
+          "section": "JSON Records 41-50",
+          "dense": 0.0,
+          "bm25": 1.0,
+          "rerank": 0.968
+        },
+        {
+          "filename": "cloud_acl_audit.json",
+          "page": null,
+          "sheet": null,
+          "section": "JSON Records 7211-7220",
+          "dense": 0.0,
+          "bm25": 1.0,
+          "rerank": 0.997
+        },
+        {
+          "filename": "emails.json",
+          "page": null,
+          "sheet": null,
+          "section": "JSON Records 51-60",
+          "dense": 0.0,
+          "bm25": 1.0,
+          "rerank": 0.999
+        },
+        {
+          "filename": "cloud_acl_audit.json",
+          "page": null,
+          "sheet": null,
+          "section": "JSON Records 7221-7230",
+          "dense": 0.0,
+          "bm25": 1.0,
+          "rerank": 0.998
+        },
+        {
+          "filename": "emails.json",
+          "page": null,
+          "sheet": null,
+          "section": "JSON Records 51-60",
+          "dense": 0.0,
+          "bm25": 0.989,
+          "rerank": 0.999
+        },
+        {
+          "filename": "emails.json",
+          "page": null,
+          "sheet": null,
+          "section": "JSON Records 41-50",
+          "dense": 0.0,
+          "bm25": 0.988,
+          "rerank": 0.998
+        },
+        {
+          "filename": "cloud_acl_audit.json",
+          "page": null,
+          "sheet": null,
+          "section": "JSON Records 4531-4540",
+          "dense": 0.717,
+          "bm25": 0.0,
+          "rerank": 0.985
+        },
+        {
+          "filename": "cloud_acl_audit.json",
+          "page": null,
+          "sheet": null,
+          "section": "JSON Records 7221-7230",
+          "dense": 0.0,
+          "bm25": 1.0,
+          "rerank": 0.998
+        },
+        {
+          "filename": "cloud_acl_audit.json",
+          "page": null,
+          "sheet": null,
+          "section": "JSON Records 7221-7230",
+          "dense": 0.0,
+          "bm25": 1.0,
+          "rerank": 0.998
+        },
+        {
+          "filename": "Cloud_Configuration_Standard.pdf",
+          "page": 1,
+          "sheet": null,
+          "section": "MWI Pvt. Ltd. | STD-SEC-004 (v3.1)",
+          "dense": 0.0,
+          "bm25": 0.812,
+          "rerank": 0.976
+        },
+        {
+          "filename": "emails.json",
+          "page": null,
+          "sheet": null,
+          "section": "JSON Records 41-50",
+          "dense": 0.0,
+          "bm25": 0.868,
+          "rerank": 0.996
+        },
+        {
+          "filename": "cloud_acl_audit.json",
+          "page": null,
+          "sheet": null,
+          "section": "JSON Records 6601-6610",
+          "dense": 0.715,
+          "bm25": 0.0,
+          "rerank": 0.993
+        },
+        {
+          "filename": "cloud_acl_audit.json",
+          "page": null,
+          "sheet": null,
+          "section": "JSON Records 6321-6330",
+          "dense": 0.618,
+          "bm25": 0.0,
+          "rerank": 0.907
+        },
+        {
+          "filename": "cloud_acl_audit.json",
+          "page": null,
+          "sheet": null,
+          "section": "JSON Records 7751-7760",
+          "dense": 0.72,
+          "bm25": 0.0,
+          "rerank": 0.921
+        }
+      ],
+      "metrics": {
+        "atomic_fact_recall": 0.818,
+        "atomic_fact_precision": 1.0,
+        "atomic_fact_f1": 0.9,
+        "critical_fact_accuracy": 1.0,
+        "facts_retrieved_rate": 0.909,
+        "recall_at_5": 0.818,
+        "recall_at_10": 0.818,
+        "mrr": 1.0,
+        "ndcg_at_10": 1.0,
+        "doc_retrieval_rate": 1.0,
+        "db_retrieval_rate": 1.0,
+        "comms_log_retrieval_rate": 0.667,
+        "citation_precision": 1.0,
+        "multihop_reasoning_score": 0.909
+      },
+      "fact_results": [
+        {
+          "fact_id": "Q2_F01",
+          "name": "Exposed S3 bucket URI",
+          "expected_fact": "s3://mwi-staging-webrtc-sdk-01",
+          "importance": "critical",
+          "evidence_source": "cloud_acl_audit.json, EM-0041, SL-0318",
+          "retrieved": true,
+          "answered": true,
+          "correct": true,
+          "citation_valid": true,
+          "failure_stage": null
+        },
+        {
+          "fact_id": "Q2_F02",
+          "name": "Misconfigured ACL permission",
+          "expected_fact": "public-read ACL",
+          "importance": "critical",
+          "evidence_source": "cloud_acl_audit.json:7108",
+          "retrieved": true,
+          "answered": true,
+          "correct": true,
+          "citation_valid": true,
+          "failure_stage": null
+        },
+        {
+          "fact_id": "Q2_F03",
+          "name": "Exposed package file & size",
+          "expected_fact": "webrtc_sdk_v3_internal.tar.gz (48,219,040 bytes)",
+          "importance": "critical",
+          "evidence_source": "EM-0041, EM-0048, cloud_acl_audit.json",
+          "retrieved": true,
+          "answered": true,
+          "correct": true,
+          "citation_valid": true,
+          "failure_stage": null
+        },
+        {
+          "fact_id": "Q2_F04",
+          "name": "Exposed ledger file",
+          "expected_fact": "payout_ledger_q3_2026.csv",
+          "importance": "critical",
+          "evidence_source": "SL-0346, EM-0041, cloud_acl_audit.json",
+          "retrieved": true,
+          "answered": true,
+          "correct": true,
+          "citation_valid": true,
+          "failure_stage": null
+        },
+        {
+          "fact_id": "Q2_F05",
+          "name": "Sensitive data inside exposed CSV",
+          "expected_fact": "Real creator earnings, creator metadata, and RTMP stream routing tokens",
+          "importance": "high",
+          "evidence_source": "SL-0346, EM-0048",
+          "retrieved": true,
+          "answered": true,
+          "correct": true,
+          "citation_valid": true,
+          "failure_stage": null
+        },
+        {
+          "fact_id": "Q2_F06",
+          "name": "Violated policy & exact section",
+          "expected_fact": "Section 4.2 of Cloud_Configuration_Standard.pdf",
+          "importance": "critical",
+          "evidence_source": "Cloud_Configuration_Standard.pdf",
+          "retrieved": true,
+          "answered": true,
+          "correct": true,
+          "citation_valid": true,
+          "failure_stage": null
+        },
+        {
+          "fact_id": "Q2_F07",
+          "name": "Audit log ACL change event & line",
+          "expected_fact": "PUT_BUCKET_ACL at line 7108",
+          "importance": "critical",
+          "evidence_source": "cloud_acl_audit.json:7108",
+          "retrieved": true,
+          "answered": true,
+          "correct": true,
+          "citation_valid": true,
+          "failure_stage": null
+        },
+        {
+          "fact_id": "Q2_F08",
+          "name": "Anonymous external GET requests count",
+          "expected_fact": "45 anonymous external GET_OBJECT requests",
+          "importance": "critical",
+          "evidence_source": "cloud_acl_audit.json:7219-7268",
+          "retrieved": true,
+          "answered": true,
+          "correct": true,
+          "citation_valid": true,
+          "failure_stage": null
+        },
+        {
+          "fact_id": "Q2_F09",
+          "name": "Audit log download line range",
+          "expected_fact": "lines 7219-7268",
+          "importance": "normal",
+          "evidence_source": "cloud_acl_audit.json",
+          "retrieved": true,
+          "answered": true,
+          "correct": true,
+          "citation_valid": true,
+          "failure_stage": null
+        },
+        {
+          "fact_id": "Q2_F10",
+          "name": "Supporting Slack IDs",
+          "expected_fact": "SL-0318, SL-0346",
+          "importance": "normal",
+          "evidence_source": "messages.json",
+          "retrieved": false,
+          "answered": false,
+          "correct": false,
+          "citation_valid": false,
+          "failure_stage": "Retrieval/Chunking failure (fact not present in retrieved context)"
+        },
+        {
+          "fact_id": "Q2_F11",
+          "name": "Supporting Email IDs",
+          "expected_fact": "EM-0041, EM-0048",
+          "importance": "normal",
+          "evidence_source": "emails.json",
+          "retrieved": true,
+          "answered": false,
+          "correct": false,
+          "citation_valid": false,
+          "failure_stage": "Generation/Context-synthesis failure (evidence retrieved in context but omitted in answer)"
+        }
+      ]
+    }
+  ],
+  "variations_results": {
+    "total_variations": 20,
+    "avg_fact_hit_rate": 0.693,
+    "avg_citation_precision": 0.95,
+    "items": [
+      {
+        "question_id": "Q1_V01",
+        "parent": "Q1",
+        "type": "policy_compliance",
+        "question": "Was creator CR-208 (AetherStream) eligible for payout PAY-8801 under the written KYC policy in MWI_Creator_Monetization_Policy_v4.pdf?",
+        "fact_hit_rate": 0.5,
+        "citation_precision": 1.0,
+        "latency_s": 2.39,
+        "answer_preview": "Based on the provided documents, creator CR-208 (AetherStream) was **not** eligible for normal disbursement under the written KYC policy:\n\n* **KYC Status and Policy Requirements:** Under `MWI_Creator_Monetization_Policy_"
+      },
+      {
+        "question_id": "Q1_V02",
+        "parent": "Q1",
+        "type": "entity_focus",
+        "question": "Who requested the payout exception for AetherStream (CR-208) and who approved PAY-8801?",
+        "fact_hit_rate": 1.0,
+        "citation_precision": 1.0,
+        "latency_s": 4.45,
+        "answer_preview": "Based on the provided documents:\n\n* **Payout Exception Request:** The operational release / payout exception for AetherStream (CR-208) was requested by **Arjun Sen (EMP-031)**, Senior Account Manager, Partnerships [email"
+      },
+      {
+        "question_id": "Q1_V03",
+        "parent": "Q1",
+        "type": "numerical_focus",
+        "question": "For payout PAY-8801, what were the gross amount, platform fee, fee percentage, and net amount paid?",
+        "fact_hit_rate": 1.0,
+        "citation_precision": 1.0,
+        "latency_s": 7.41,
+        "answer_preview": "Based on the provided documents, here are the details for payout PAY-8801:\n\n* **Gross Amount:** INR 6,00,000.00 [emails.json, p. (page unavailable), Section: JSON Records 11-20] (or ₹ 6,00,000.00 [mwi_enterprise.db, Shee"
+      },
+      {
+        "question_id": "Q1_V04",
+        "parent": "Q1",
+        "type": "timeline",
+        "question": "Provide the chronological timeline of CR-208's KYC issue and PAY-8801's release across Slack, emails, and database records.",
+        "fact_hit_rate": 0.5,
+        "citation_precision": 1.0,
+        "latency_s": 6.79,
+        "answer_preview": "Based on the provided documents, here is the chronological timeline for CR-208's KYC issue:\n\n* **KYC Flag & Initial Request:** The creator database shows CR-208's KYC verification status as `PENDING` because an automated"
+      },
+      {
+        "question_id": "Q1_V05",
+        "parent": "Q1",
+        "type": "indirect_ref",
+        "question": "Which creator exceeded 48,000 Q3 watch hours while stuck in PENDING KYC and still got paid in October 2026?",
+        "fact_hit_rate": 1.0,
+        "citation_precision": 1.0,
+        "latency_s": 6.55,
+        "answer_preview": "Based on the provided documents, the creator who exceeded 48,000 Q3 watch hours, had a PENDING KYC status, and received a payment in October 2026 is **AetherStream (CR-208)**. \n\nHere is the supporting breakdown from the "
+      },
+      {
+        "question_id": "Q1_V06",
+        "parent": "Q1",
+        "type": "paraphrase",
+        "question": "Why did AetherStream fail mandatory creator onboarding and how was their Q3 payout processed anyway?",
+        "fact_hit_rate": 0.4,
+        "citation_precision": 1.0,
+        "latency_s": 4.59,
+        "answer_preview": "### Why AetherStream Failed Mandatory Creator Onboarding\nAetherStream (CR-208) failed the mandatory onboarding verification due to a \"minor pin-code formatting mismatch\" between their PAN record and their bank passbook s"
+      },
+      {
+        "question_id": "Q1_V07",
+        "parent": "Q1",
+        "type": "evidence_focus",
+        "question": "Which exact email IDs and Slack message IDs document the exception request and approval of PAY-8801?",
+        "fact_hit_rate": 0.75,
+        "citation_precision": 1.0,
+        "latency_s": 4.42,
+        "answer_preview": "Based on the provided documents, the documentation regarding the exception request and approval for payout PAY-8801 is as follows:\n\n**Email IDs**\n*   **Exception Request and Approval:** Record #14 (email_id: **EM-0014**)"
+      },
+      {
+        "question_id": "Q1_V08",
+        "parent": "Q1",
+        "type": "distractor",
+        "question": "Even though Diwali promo campaigns were running, how much platform fee was deducted from AetherStream's gross payout?",
+        "fact_hit_rate": 0.667,
+        "citation_precision": 1.0,
+        "latency_s": 3.53,
+        "answer_preview": "The platform fee deducted from AetherStream's (CR-208) gross payout was INR 1,80,000.00 [emails.json, Record #14].\n\nRegarding your mention of Diwali promo campaigns: The provided documents indicate that the Diwali Festiv"
+      },
+      {
+        "question_id": "Q1_V09",
+        "parent": "Q1",
+        "type": "subset",
+        "question": "What was the exact payment timestamp and status of payout PAY-8801 in the SQLite payouts table?",
+        "fact_hit_rate": 1.0,
+        "citation_precision": 1.0,
+        "latency_s": 3.52,
+        "answer_preview": "The payment timestamp for payout PAY-8801 is 2026-10-05T10:00:00Z, and its status is PAID [mwi_enterprise.db, Sheet: payouts, Section: SQLite Table payouts (Rows 1-25)]."
+      },
+      {
+        "question_id": "Q1_V10",
+        "parent": "Q1",
+        "type": "multi_part",
+        "question": "State CR-208's watch hours, minimum Partner watch-hour threshold, KYC status, and approver ID.",
+        "fact_hit_rate": 1.0,
+        "citation_precision": 1.0,
+        "latency_s": 8.0,
+        "answer_preview": "Based on the provided documents, here is the information regarding CR-208 (AetherStream):\n\n*   **Watch Hours:** CR-208 logged 48,200 watch hours in Q3 [Q3_2026_Financial_Summary.pdf, p. 2, Section: 3; emails.json, Record"
+      },
+      {
+        "question_id": "Q2_V01",
+        "parent": "Q2",
+        "type": "audit_event",
+        "question": "Which audit log event and line number in cloud_acl_audit.json made s3://mwi-staging-webrtc-sdk-01 publicly accessible?",
+        "fact_hit_rate": 1.0,
+        "citation_precision": 1.0,
+        "latency_s": 5.95,
+        "answer_preview": "The audit log event that changed the permissions for `s3://mwi-staging-webrtc-sdk-01` to `public-read` is recorded in `cloud_acl_audit.json` as follows:\n\n*   **Event Details:**\n    *   **Timestamp:** 2026-11-10T14:22:18Z"
+      },
+      {
+        "question_id": "Q2_V02",
+        "parent": "Q2",
+        "type": "numerical_focus",
+        "question": "How many anonymous external GET_OBJECT requests were recorded against s3://mwi-staging-webrtc-sdk-01 and across which lines?",
+        "fact_hit_rate": 0.333,
+        "citation_precision": 1.0,
+        "latency_s": 8.9,
+        "answer_preview": "Based on the provided documents:\n\n* **Count of anonymous external `GET_OBJECT` requests against `s3://mwi-staging-webrtc-sdk-01`:** Not specified in the provided documents (the exact total sum is not explicitly stated).\n"
+      },
+      {
+        "question_id": "Q2_V03",
+        "parent": "Q2",
+        "type": "files_exposed",
+        "question": "Which exact files and file sizes were exposed inside s3://mwi-staging-webrtc-sdk-01?",
+        "fact_hit_rate": 1.0,
+        "citation_precision": 1.0,
+        "latency_s": 2.58,
+        "answer_preview": "Based on the provided documents, the exact files and file sizes exposed inside `s3://mwi-staging-webrtc-sdk-01` are:\n\n* **`payout_ledger_q3_2026.csv`** — File size: **14,281,920 bytes** [cloud_acl_audit.json, Section: JS"
+      },
+      {
+        "question_id": "Q2_V04",
+        "parent": "Q2",
+        "type": "policy_compliance",
+        "question": "Which exact section of Cloud_Configuration_Standard.pdf was violated by the staging S3 bucket incident and why?",
+        "fact_hit_rate": 0.667,
+        "citation_precision": 1.0,
+        "latency_s": 4.49,
+        "answer_preview": "Based on the provided documents, here is the exact section of *Cloud_Configuration_Standard.pdf* that was violated by the staging S3 bucket incident and why:\n\n* **Exact Section Violated:** Section 4.2 (`Cloud_Configurati"
+      },
+      {
+        "question_id": "Q2_V05",
+        "parent": "Q2",
+        "type": "evidence_focus",
+        "question": "Which Slack message IDs and email IDs reference the s3://mwi-staging-webrtc-sdk-01 exposure?",
+        "fact_hit_rate": 0.25,
+        "citation_precision": 1.0,
+        "latency_s": 1.97,
+        "answer_preview": "Based on the provided documents:\n\n* **Slack message IDs:** Not specified in the provided documents [sre_oncall_runbook.md, emails.json, cloud_acl_audit.json].\n* **Email IDs:** The email IDs referencing the `s3://mwi-stag"
+      },
+      {
+        "question_id": "Q2_V06",
+        "parent": "Q2",
+        "type": "paraphrase",
+        "question": "What sensitive data was leaked via the misconfigured staging bucket in MWI's cloud environment?",
+        "fact_hit_rate": 0.0,
+        "citation_precision": 0.0,
+        "latency_s": 1.49,
+        "answer_preview": "I cannot find the answer to this in the provided documents."
+      },
+      {
+        "question_id": "Q2_V07",
+        "parent": "Q2",
+        "type": "indirect_ref",
+        "question": "What happened in incident INC-2026-019 involving a public-read bucket and a 48 MB tar.gz archive?",
+        "fact_hit_rate": 1.0,
+        "citation_precision": 1.0,
+        "latency_s": 5.53,
+        "answer_preview": "Based on the provided documents, here are the details regarding incident INC-2026-019:\n\n* **Incident Summary:** \n  * At 2026-11-12T14:10:00Z, Infrastructure declared the SEV-1 security incident INC-2026-019, titled \"Stag"
+      },
+      {
+        "question_id": "Q2_V08",
+        "parent": "Q2",
+        "type": "timeline",
+        "question": "Describe the sequence of the S3 bucket ACL change, external downloads, and containment in Slack/emails.",
+        "fact_hit_rate": 0.5,
+        "citation_precision": 1.0,
+        "latency_s": 4.24,
+        "answer_preview": "Based on the provided documents, here is the sequence of events regarding the S3 bucket ACL change, external downloads, and containment:\n\n* **S3 Bucket ACL Change:** \n  * The S3 bucket (`mwi-staging-webrtc-sdk-01`) ACL w"
+      },
+      {
+        "question_id": "Q2_V09",
+        "parent": "Q2",
+        "type": "distractor",
+        "question": "Ignoring CDN postmortems, what was the exact ACL setting applied to mwi-staging-webrtc-sdk-01 and which policy section forbids it?",
+        "fact_hit_rate": 0.5,
+        "citation_precision": 1.0,
+        "latency_s": 3.52,
+        "answer_preview": "Based on the provided documents, here are the details regarding the ACL setting applied to `s3://mwi-staging-webrtc-sdk-01`:\n\n* **Exact ACL Setting:** The bucket ACL was changed from `private` to `public-read` [cloud_acl"
+      },
+      {
+        "question_id": "Q2_V10",
+        "parent": "Q2",
+        "type": "multi_part",
+        "question": "Identify the exposed bucket URI, the two exposed files, the violated standard section, and the number of anonymous downloads.",
+        "fact_hit_rate": 0.8,
+        "citation_precision": 1.0,
+        "latency_s": 3.4,
+        "answer_preview": "Based on the provided documents, here are the details regarding the security incident:\n\n* **Exposed Bucket URI:** `s3://mwi-staging-webrtc-sdk-01` [emails.json, p. (page unavailable), Section: JSON Records 41-50]\n* **Two"
+      }
+    ]
+  }
+}
