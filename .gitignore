@@ -1,0 +1,24 @@
+# Environment & Secrets
+.env
+
+# Virtual Environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Local Vector DB & Indexed Data
+data/
+evaluation/.cache/
+evaluation/datasets/pool/
+*.sqlite3
+
+# IDE & OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
