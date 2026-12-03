@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enterprise Advanced RAG Assistant</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+
+<body>
+  <div class="app-layout">
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="brand">
+          <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2L2 7l10 5 10-5-10-5z" />
+            <path d="M2 17l10 5 10-5" />
+            <path d="M2 12l10 5 10-5" />
+          </svg>
+          <div>
+            <h1>RAG Knowledge</h1>
+            <span class="subtitle">Zero-Hallucination Engine</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Drag & Drop Uploader -->
+      <div class="sidebar-section">
+        <label class="section-title">Upload Documents</label>
+        <div id="drop-zone" class="drop-zone">
+          <input type="file" id="file-input" multiple accept=".pdf,.docx,.doc,.txt,.md,.csv,.xlsx,.xls,.html,.htm,.json,.jsonl,.log,.db,.sqlite,.sqlite3"
+            hidden>
+          <svg class="upload-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="17 8 12 3 7 8" />
+            <line x1="12" y1="3" x2="12" y2="15" />
+          </svg>
+          <p class="drop-text">Drop files here or <span class="browse-link">browse</span></p>
+          <p class="drop-hint">PDF, DOCX, XLSX, CSV, JSON, LOG, DB, MD, HTML, TXT</p>
+        </div>
+        <div id="upload-status" class="upload-status hidden"></div>
+      </div>
+
+      <!-- Indexed Documents List -->
+      <div class="sidebar-section documents-section">
+        <div class="section-header-row">
+          <label class="section-title">Indexed Knowledge Base</label>
+          <span id="doc-count-badge" class="count-badge">0</span>
+        </div>
+        <ul id="document-list" class="document-list">
+          <li class="empty-docs">No documents indexed yet.</li>
+        </ul>
+      </div>
+
+      <!-- Retrieval Settings -->
+      <div class="sidebar-section settings-section">
+        <label class="section-title">Pipeline Settings</label>
+
+        <div class="setting-row">
+          <label for="toggle-hybrid" class="setting-label">
+            Hybrid Search (Dense + BM25)
+          </label>
+          <input type="checkbox" id="toggle-hybrid" checked>
+        </div>
+
+        <div class="setting-row">
+          <label for="toggle-rerank" class="setting-label">
+            Cross-Encoder Reranking
+          </label>
+          <input type="checkbox" id="toggle-rerank" checked>
+        </div>
+
+        <div class="setting-row">
+          <label for="toggle-multiquery" class="setting-label">
+            Multi-Query Expansion
+          </label>
+          <input type="checkbox" id="toggle-multiquery">
+        </div>
+
+        <div class="setting-slider">
+          <div class="slider-header">
+            <span>Top-K Contexts</span>
+            <span id="topk-val" class="mono-val">5</span>
+          </div>
+          <input type="range" id="topk-slider" min="1" max="10" value="5">
+        </div>
+
+        <div class="sidebar-actions">
+          <button id="btn-clear-chat" class="btn-secondary">Clear Chat</button>
+          <button id="btn-clear-kb" class="btn-danger-outline" title="Remove all indexed documents">Reset KB</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN CHAT WORKSPACE -->
+    <main class="chat-workspace">
+      <header class="chat-header">
+        <div class="header-status">
+          <span class="status-dot"></span>
+          <span id="pipeline-status-text">Ready • Hybrid + Parent-Child + FlashRank</span>
+        </div>
+
+      </header>
+
+      <div id="chat-messages" class="chat-messages">
+        <!-- Empty State -->
+        <div id="empty-state" class="empty-state">
+          <div class="empty-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+              <polyline points="14 2 14 8 20 8" />
+              <line x1="16" y1="13" x2="8" y2="13" />
+              <line x1="16" y1="17" x2="8" y2="17" />
+              <polyline points="10 9 9 9 8 9" />
+            </svg>
+          </div>
+          <h2>Ask anything about your documents</h2>
+          <p>Upload PDFs, Word documents, spreadsheets, Markdown, or HTML files in the left sidebar. Answers are
+            strictly grounded with verifiable inline citations and zero hallucination.</p>
+          <div class="capability-pills">
+            <span>Parent-Child Retrieval</span>
+            <span>RRF Hybrid Search</span>
+            <span>Cross-Encoder Reranking</span>
+            <span>Strict Grounding</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chat Input Form -->
+      <div class="chat-input-container">
+        <form id="chat-form" class="chat-form">
+          <textarea id="chat-input" placeholder="Ask a factual, analytical, comparative, or multi-hop question..."
+            rows="1" required></textarea>
+          <button type="submit" id="send-btn" class="send-btn" title="Send message">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="22" y1="2" x2="11" y2="13" />
+              <polygon points="22 2 15 22 11 13 2 9 22 2" />
+            </svg>
+          </button>
+        </form>
+        <div class="input-footer">
+          Responses are strictly grounded in uploaded documents. Unsupported claims are refused.
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+
+</html>
